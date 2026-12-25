@@ -93,10 +93,43 @@ footer{margin-top:44px;color:var(--muted);font-size:.9rem;text-align:center;padd
 footer::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:120px;height:4px;border-radius:99px;background:linear-gradient(90deg,transparent,var(--river2),var(--gold2),transparent)}
 .src a{text-decoration:none;border-bottom:1px dotted currentColor;overflow-wrap:anywhere}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* ---------- picture-book accents: abstract ear motif, primary dots ---------- */
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;
+ background-image:radial-gradient(circle,#e4572e26 2.2px,transparent 2.8px),radial-gradient(circle,#2a7fbf22 2.2px,transparent 2.8px),radial-gradient(circle,#f2c2302b 2.2px,transparent 2.8px);
+ background-size:56px 56px,56px 56px,56px 56px;background-position:0 0,28px 18px,14px 38px}
+.hero,.wrap{z-index:1}
+.miffy-ears{position:absolute;top:-14px;right:18px;width:74px;height:92px;z-index:3;pointer-events:none;transform-origin:50% 90%;animation:earSway 7s ease-in-out infinite alternate;filter:drop-shadow(0 4px 8px rgba(0,0,0,.25))}
+@keyframes earSway{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+@media(max-width:520px){.miffy-ears{width:56px;height:70px;right:12px;top:-10px}}
+h2::before{width:24px;height:28px;border-radius:0;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2044%2052%27%3E%3Cellipse%20cx%3D%2714%27%20cy%3D%2724%27%20rx%3D%278%27%20ry%3D%2722%27%20fill%3D%27%23ffffff%27%20stroke%3D%27%232b2118%27%20stroke-width%3D%274%27%2F%3E%3Cellipse%20cx%3D%2730%27%20cy%3D%2724%27%20rx%3D%278%27%20ry%3D%2722%27%20fill%3D%27%23ffffff%27%20stroke%3D%27%232b2118%27%20stroke-width%3D%274%27%2F%3E%3Cellipse%20cx%3D%2714%27%20cy%3D%2726%27%20rx%3D%273.4%27%20ry%3D%2714%27%20fill%3D%27%23e4572e%27%2F%3E%3Cellipse%20cx%3D%2730%27%20cy%3D%2726%27%20rx%3D%273.4%27%20ry%3D%2714%27%20fill%3D%27%23f2c230%27%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;box-shadow:none}
+.sub{padding-left:35px}
+h2 .day{border:2.5px solid rgba(255,255,255,.85);outline:2px solid #2b211833}
+.badge{border:2px solid #2b211840}
+.badge.must{border-color:#e4572e}
+.badge.opt{border-color:#2a7fbf}
+.badge.hard{border-color:#d99a1f}
+.map{border-width:2.5px;border-color:color-mix(in srgb,var(--river) 75%,#2b2118)}
+nav a{border-width:2px}
+.tl li:nth-child(2)::before{border-color:#e4572e}
+.tl li:nth-child(3)::before{border-color:#2a7fbf}
+.tl li:nth-child(4)::before{border-color:#3f9a4d}
+.tl li:nth-child(5)::before{border-color:#d99a1f}
+footer::after{content:"";display:block;height:30px;margin:14px auto 0;max-width:220px;
+ background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2044%2052%27%3E%3Cellipse%20cx%3D%2714%27%20cy%3D%2724%27%20rx%3D%278%27%20ry%3D%2722%27%20fill%3D%27%23ffffff%27%20stroke%3D%27%232b2118%27%20stroke-width%3D%274%27%2F%3E%3Cellipse%20cx%3D%2730%27%20cy%3D%2724%27%20rx%3D%278%27%20ry%3D%2722%27%20fill%3D%27%23ffffff%27%20stroke%3D%27%232b2118%27%20stroke-width%3D%274%27%2F%3E%3Cellipse%20cx%3D%2714%27%20cy%3D%2726%27%20rx%3D%273.4%27%20ry%3D%2714%27%20fill%3D%27%23e4572e%27%2F%3E%3Cellipse%20cx%3D%2730%27%20cy%3D%2726%27%20rx%3D%273.4%27%20ry%3D%2714%27%20fill%3D%27%23f2c230%27%2F%3E%3C%2Fsvg%3E") center/auto 30px repeat-x;opacity:.9}
+@media(prefers-reduced-motion:reduce){.miffy-ears{animation:none}}
 </style>
 </head>
 <body>
 <header class="hero">
+  <svg class="miffy-ears" aria-hidden="true" viewBox="0 0 88 104" focusable="false">
+    <ellipse cx="28" cy="50" rx="15" ry="46" fill="#ffffff" stroke="#2b2118" stroke-width="6"/>
+    <ellipse cx="60" cy="50" rx="15" ry="46" fill="#ffffff" stroke="#2b2118" stroke-width="6"/>
+    <ellipse cx="28" cy="54" rx="6" ry="30" fill="#e4572e"/>
+    <ellipse cx="60" cy="54" rx="6" ry="30" fill="#f2c230"/>
+    <circle cx="8" cy="96" r="5" fill="#2a7fbf"/><circle cx="80" cy="96" r="5" fill="#3f9a4d"/>
+  </svg>
+
   <div class="lang-switch" role="group" aria-label="語言 / 言語" data-i18n-aria="langSwitchAria">
     <button type="button" data-lang-btn="zh-Hant" aria-pressed="true">中文</button>
     <span aria-hidden="true">｜</span>
