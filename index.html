@@ -73,11 +73,12 @@ a{color:var(--soy2)}
  border:2px solid var(--soy);outline:1px solid var(--line);outline-offset:3px;
  padding:16px 8px 12px;box-shadow:4px 5px 0 color-mix(in srgb,var(--soy) 22%,transparent)}
 @media(max-width:560px){.hero-scroll{right:12px;font-size:.92rem;padding:12px 6px 10px;top:80px}}
-/* bunny-ear kamon emblem on the noren */
-.kamon{position:absolute;top:8px;left:50%;transform:translateX(-50%);z-index:5;width:52px;height:52px;pointer-events:none}
+/* bunny-head kamon emblem on the noren: round blank head, shorter wider ears (2:1), no face */
+.kamon{position:absolute;top:8px;left:50%;transform:translateX(-50%);z-index:5;width:58px;height:58px;pointer-events:none;transform-origin:50% 90%;animation:kamonSway 7s ease-in-out infinite alternate}
+@keyframes kamonSway{from{transform:translateX(-50%) rotate(-1.2deg)}to{transform:translateX(-50%) rotate(1.2deg)}}
 .kamon .disc{fill:#fdfaf1;stroke:#1d2f45;stroke-width:3}
 .kamon .ear{fill:#ffffff;stroke:#111111;stroke-width:3.2;stroke-linejoin:round}
-@media(max-width:560px){.kamon{width:44px;height:44px;top:10px}}
+@media(max-width:560px){.kamon{width:50px;height:50px;top:10px}}
 .lang-switch{display:inline-flex;align-items:center;gap:2px;background:var(--paper);
  border:2px solid var(--soy);border-radius:3px;padding:2px;box-shadow:3px 3px 0 color-mix(in srgb,var(--soy) 25%,transparent)}
 .lang-switch button{margin:0;background:transparent;border:none;color:var(--ink);padding:6px 14px;min-height:40px;border-radius:2px;font-size:.92rem;cursor:pointer;font-family:inherit}
@@ -126,6 +127,7 @@ section.river-side::before{background:var(--river);border-color:color-mix(in srg
 @media(max-width:520px){section{padding-left:40px}section::before{font-size:.85rem;padding:12px 5px 8px}}
 h2{font-family:var(--serif);font-size:1.45rem;font-weight:800;margin:0 0 6px;
  display:flex;align-items:center;gap:10px;flex-wrap:wrap;line-height:1.4;letter-spacing:.03em}
+h2::before{content:"";flex:0 0 auto;width:30px;height:36px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20120%27%3E%3Cg%20fill%3D%27%23ffffff%27%20stroke%3D%27%23111111%27%20stroke-width%3D%275%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M26%2C58%20L26%2C26%20C26%2C13%2031%2C4%2037%2C4%20C43%2C4%2048%2C13%2048%2C26%20L48%2C58%20Z%27%2F%3E%3Cpath%20d%3D%27M52%2C58%20L52%2C26%20C52%2C13%2057%2C4%2063%2C4%20C69%2C4%2074%2C13%2074%2C26%20L74%2C58%20Z%27%2F%3E%3Cellipse%20cx%3D%2750%27%20cy%3D%2782%27%20rx%3D%2734%27%20ry%3D%2730%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") center/contain no-repeat}
 h2 .day{font-family:var(--sans);color:#fdfaf1;font-size:.8rem;font-weight:800;letter-spacing:.14em;
  background:var(--wood2);border:2px solid var(--wood);border-radius:3px;padding:4px 11px;
  box-shadow:2px 2px 0 color-mix(in srgb,var(--wood) 30%,transparent)}
@@ -210,6 +212,7 @@ footer{margin-top:48px;color:var(--muted);font-size:.9rem;text-align:center;
 footer::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);
  width:150px;height:8px;
  background:repeating-linear-gradient(90deg,var(--soy) 0 18px,transparent 18px 24px)}
+footer::after{content:"";display:block;height:32px;margin:16px auto 0;max-width:220px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20120%27%3E%3Cg%20fill%3D%27%23ffffff%27%20stroke%3D%27%23111111%27%20stroke-width%3D%275%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M26%2C58%20L26%2C26%20C26%2C13%2031%2C4%2037%2C4%20C43%2C4%2048%2C13%2048%2C26%20L48%2C58%20Z%27%2F%3E%3Cpath%20d%3D%27M52%2C58%20L52%2C26%20C52%2C13%2057%2C4%2063%2C4%20C69%2C4%2074%2C13%2074%2C26%20L74%2C58%20Z%27%2F%3E%3Cellipse%20cx%3D%2750%27%20cy%3D%2782%27%20rx%3D%2734%27%20ry%3D%2730%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") center/auto 32px repeat-x}
 .src a{text-decoration:none;border-bottom:1px dotted currentColor;overflow-wrap:anywhere}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -217,9 +220,13 @@ footer::before{content:"";position:absolute;top:0;left:50%;transform:translateX(
 <body>
 <header class="hero">
   <svg class="kamon" aria-hidden="true" viewBox="0 0 100 100" focusable="false">
+    <defs><clipPath id="kamonClip"><circle cx="50" cy="50" r="43"/></clipPath></defs>
     <circle class="disc" cx="50" cy="50" r="45"/>
-    <path class="ear" d="M33,82 L33,38 C33,25 36,16 41,16 C46,16 49,25 49,38 L49,82 Z"/>
-    <path class="ear" d="M53,82 L53,38 C53,25 56,16 61,16 C66,16 69,25 69,38 L69,82 Z"/>
+    <g class="bunny" clip-path="url(#kamonClip)">
+      <path class="ear" d="M32,52 L32,30 C32,20 36,14 40,14 C44,14 48,20 48,30 L48,52 Z"/>
+      <path class="ear" d="M52,52 L52,30 C52,20 56,14 60,14 C64,14 68,20 68,30 L68,52 Z"/>
+      <ellipse class="ear" cx="50" cy="72" rx="26" ry="22"/>
+    </g>
   </svg>
   <div class="hero-scroll" aria-hidden="true">龍野城下町</div>
 
