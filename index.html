@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>兵庫龍野跨年四天三夜｜12/30–1/2</title>
+<style>
+:root{--bg:#f3ece0;--paper:#fffdf7;--ink:#2b2118;--muted:#716354;--deep:#3a2417;--soy:#6b3a1f;--soy2:#96502a;--river:#2e7d7b;--river2:#3f9a94;--gold:#d99a35;--gold2:#f0b84e;--gold-soft:#f8ead0;--line:#e2d4bd;--must:#a83c1e;--must-bg:#f9e3d8;--opt:#2e7d7b;--opt-bg:#e0efec;--warn-bg:#fdf0d3;--closed:#8c2f22;--closed-bg:#f9e0da;--shadow:0 12px 32px rgba(58,36,23,.13);--shadow-sm:0 4px 14px rgba(58,36,23,.09)}
+@media(prefers-color-scheme:dark){:root{--bg:#171008;--paper:#271a10;--ink:#f4ead9;--muted:#c3ab8d;--deep:#120b05;--line:#4a3520;--gold-soft:#3d2c12;--must-bg:#452216;--opt-bg:#173936;--warn-bg:#3a2d0f;--closed:#ffab96;--closed-bg:#46231c;--shadow:0 12px 32px rgba(0,0,0,.45);--shadow-sm:0 4px 14px rgba(0,0,0,.35)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;line-break:strict}
+body{margin:0;color:var(--ink);font-family:"Noto Sans TC","Noto Sans JP","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.7;padding-bottom:max(env(safe-area-inset-bottom,0px),8px);background:radial-gradient(560px 320px at 110% -40px,rgba(217,154,53,.16),transparent 65%),radial-gradient(480px 300px at -10% 42%,rgba(46,125,123,.12),transparent 65%),radial-gradient(520px 340px at 105% 80%,rgba(150,80,42,.12),transparent 65%),var(--bg)}
+html[lang="ja"] body{font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans TC",system-ui,sans-serif}
+a{color:var(--soy2)}@media(prefers-color-scheme:dark){a{color:#f0b84e}}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px 56px;position:relative}
+.hero{position:relative;overflow:hidden;color:#fdf6e7;border-radius:0 0 34px 34px;padding:30px 22px 108px;background:linear-gradient(180deg,#241207 0%,#4a2410 45%,#7a3f1d 78%,#2e7d7b 135%);box-shadow:0 18px 40px rgba(36,18,7,.4)}
+.hero>*{position:relative;z-index:2}
+.hero-art{position:absolute;inset:auto 0 0 0;width:100%;height:165px;z-index:1;pointer-events:none}
+.hero-art .sun{fill:#f6c453}.hero-art .sun-halo{fill:#f0b84e;opacity:.22}
+.hero-art .mt{fill:#2a1508;opacity:.65}
+.hero-art .roof{fill:#1c0e05;opacity:.92}
+.hero-art .wall{fill:#f3e5cb;opacity:.9}
+.hero-art .river{fill:#bfe6e0;opacity:.5}
+.hero-art .river2{fill:#e8f6f2;opacity:.65}
+.hero-art .spark{fill:#ffe9b0}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-50px)}}
+@keyframes twinkle{0%,100%{opacity:.25}50%{opacity:.9}}
+.hero-art .river{animation:drift 13s ease-in-out infinite alternate}
+.hero-art .spark{animation:twinkle 3.8s ease-in-out infinite}
+.hero-art .spark.s2{animation-delay:1.3s}.hero-art .spark.s3{animation-delay:2.2s}
+.lang-switch{display:inline-flex;align-items:center;gap:2px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:3px}
+.lang-switch button{margin:0;background:transparent;border:none;color:#fdf6e7;padding:6px 14px;min-height:40px;border-radius:999px;font-size:.92rem;cursor:pointer}
+.lang-switch button[aria-pressed="true"]{background:linear-gradient(135deg,#f6c453,#d99a35);color:#3a2417;font-weight:700}
+.hero .date{display:inline-block;letter-spacing:.18em;font-size:.82rem;color:#ffd98a;font-weight:700;margin-top:22px;padding:4px 12px;border:1px solid rgba(255,217,138,.55);border-radius:999px;background:rgba(36,18,7,.4)}
+.hero h1{margin:.45rem 0 .4rem;font-size:clamp(1.9rem,7vw,2.9rem);line-height:1.22;text-shadow:0 3px 18px rgba(0,0,0,.4)}
+.hero h1::after{content:"";display:block;width:72px;height:5px;border-radius:99px;margin-top:12px;background:linear-gradient(90deg,#f0b84e,#3f9a94)}
+.hero p{margin:.2rem 0;max-width:38em;color:#f7ead2}
+.hero .verified{margin-top:16px;display:inline-block;background:rgba(255,255,255,.13);border:1px solid rgba(255,217,138,.55);border-radius:14px;padding:8px 14px;font-size:.88rem}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 4px}
+.badge{display:inline-flex;align-items:center;gap:5px;font-size:.8rem;font-weight:700;border-radius:999px;padding:3px 11px;vertical-align:middle}
+.badge.must{background:var(--must-bg);color:var(--must)}
+.badge.opt{background:var(--opt-bg);color:var(--opt)}
+.badge.hard{background:var(--gold-soft);color:#8a5a08}
+@media(prefers-color-scheme:dark){.badge.hard{color:#ffd98a}}
+.badge.closed{background:var(--closed-bg);color:var(--closed)}
+.badge.info{background:var(--paper);color:var(--muted);border:1px dashed var(--muted)}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);margin:14px -16px 0;padding:10px 16px;display:flex;gap:8px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:700;font-size:.92rem;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 15px;min-height:44px;display:inline-flex;align-items:center;box-shadow:var(--shadow-sm)}
+nav a:active{transform:scale(.96)}
+section{margin-top:40px;scroll-margin-top:76px;animation:rise .5s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+h2{font-size:1.5rem;margin:0 0 6px;display:flex;align-items:center;gap:11px;flex-wrap:wrap;line-height:1.35}
+h2::before{content:"";flex:0 0 auto;width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f6c453,#d99a35 70%);box-shadow:0 0 0 5px var(--gold-soft)}
+h2 .day{color:#fff;font-size:.82rem;font-weight:800;letter-spacing:.12em;background:linear-gradient(135deg,var(--soy),var(--soy2));border-radius:999px;padding:4px 13px;box-shadow:0 4px 12px rgba(107,58,31,.35)}
+h2 .day.river{background:linear-gradient(135deg,var(--river),var(--river2))}
+.sub{color:var(--muted);margin:0 0 16px;padding-left:21px}
+.card{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:19px 19px 19px 23px;box-shadow:var(--shadow);margin-bottom:15px;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(180deg,var(--gold2),var(--soy2) 55%,var(--river))}
+.card.river::before{background:linear-gradient(180deg,var(--river2),var(--river) 60%,var(--gold))}
+.card h3{margin:0 0 9px;font-size:1.13rem;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.card p{margin:.35rem 0}
+ul{margin:.4rem 0;padding-left:1.25rem}li{margin:.35rem 0}
+.grid{display:grid;gap:14px}
+@media(min-width:760px){.grid.two{grid-template-columns:1fr 1fr}}
+.map{display:inline-flex;align-items:center;gap:7px;margin:11px 8px 0 0;text-decoration:none;font-weight:700;font-size:.9rem;color:var(--river);background:var(--opt-bg);border:1.5px solid color-mix(in srgb,var(--river) 55%,transparent);border-radius:999px;padding:7px 15px 7px 12px;min-height:44px}
+@media(prefers-color-scheme:dark){.map{color:#8fd8d2}}
+.map::before{content:"";flex:0 0 auto;width:15px;height:15px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 1 1 0 5z'/%3E%3C/svg%3E") center/contain no-repeat}
+.map:active{transform:scale(.96)}
+.time{font-variant-numeric:tabular-nums;font-weight:800;color:var(--soy2)}
+.alert{background:linear-gradient(135deg,var(--warn-bg),color-mix(in srgb,var(--warn-bg) 55%,var(--paper)));border:1px solid var(--gold);border-left:5px solid var(--gold);border-radius:16px;padding:13px 17px;margin-bottom:15px;box-shadow:var(--shadow-sm)}
+.tl{list-style:none;margin:6px 0 2px;padding:0 0 0 8px;position:relative}
+.tl::before{content:"";position:absolute;left:15px;top:14px;bottom:14px;width:3px;border-radius:99px;background:linear-gradient(180deg,var(--gold2),var(--soy2) 45%,var(--river))}
+.tl li{position:relative;display:flex;gap:14px;padding:12px 0 12px 26px}
+.tl li::before{content:"";position:absolute;left:2px;top:20px;width:13px;height:13px;border-radius:50%;background:var(--paper);border:3.5px solid var(--soy2);box-shadow:0 0 0 3px var(--gold-soft);z-index:1}
+.tl li:nth-child(1)::before{border-color:var(--gold)}
+.tl .t{flex:0 0 auto;align-self:flex-start;font-weight:800;font-variant-numeric:tabular-nums;color:var(--deep);background:linear-gradient(135deg,var(--gold-soft),color-mix(in srgb,var(--gold-soft) 55%,var(--paper)));border:1px solid color-mix(in srgb,var(--gold) 55%,transparent);border-radius:999px;padding:3px 12px;font-size:.88rem;white-space:nowrap}
+@media(prefers-color-scheme:dark){.tl .t{color:#ffd98a}}
+.tl .d{flex:1;min-width:0;padding-top:2px}
+@media(max-width:520px){.tl li{flex-direction:column;gap:6px}}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{text-align:left;padding:8px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-size:.85rem;letter-spacing:.06em}
+td .badge{white-space:nowrap}
+#tickets .card{border:1.5px solid color-mix(in srgb,var(--gold) 65%,transparent);background:radial-gradient(circle 13px at 0 50%,var(--bg) 12px,transparent 13px),radial-gradient(circle 13px at 100% 50%,var(--bg) 12px,transparent 13px),linear-gradient(135deg,color-mix(in srgb,var(--gold-soft) 65%,var(--paper)),var(--paper) 55%)}
+#tickets .card::before{display:none}
+#tickets .card::after{content:"";position:absolute;top:14px;bottom:14px;right:52px;border-left:2px dashed color-mix(in srgb,var(--gold) 70%,transparent);pointer-events:none}
+@media(max-width:560px){#tickets .card::after{display:none}}
+.unconfirmed{border:1.5px dashed color-mix(in srgb,var(--gold) 80%,var(--muted));background:linear-gradient(180deg,color-mix(in srgb,var(--warn-bg) 55%,var(--paper)),var(--paper) 140px)}
+.unconfirmed::before{background:repeating-linear-gradient(180deg,var(--gold) 0 7px,transparent 7px 14px)}
+small{color:var(--muted)}
+footer{margin-top:44px;color:var(--muted);font-size:.9rem;text-align:center;padding:20px 14px 4px;position:relative}
+footer::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:120px;height:4px;border-radius:99px;background:linear-gradient(90deg,transparent,var(--river2),var(--gold2),transparent)}
+.src a{text-decoration:none;border-bottom:1px dotted currentColor;overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="lang-switch" role="group" aria-label="語言 / 言語" data-i18n-aria="langSwitchAria">
+    <button type="button" data-lang-btn="zh-Hant" aria-pressed="true">中文</button>
+    <span aria-hidden="true">｜</span>
+    <button type="button" data-lang-btn="ja" aria-pressed="false">日本語</button>
+  </div>
+  <div class="date" data-i18n="heroDate">2026 · 12/30（三）– 2027 · 1/2（六）</div>
+  <h1 data-i18n="heroTitle">兵庫龍野跨年</h1>
+  <p data-i18n="heroIntro">醤油與素麵的城下町，住三晚慢慢跨年。選項池排法，只標硬性時間；年末年始休館的先講清楚。</p>
+  <p class="verified" data-i18n="heroVerified">資料查證：2026-12-26，官方來源優先；班次與現場狀況以當日公告為準。</p>
+  <svg class="hero-art" aria-hidden="true" viewBox="0 0 1000 165" preserveAspectRatio="xMidYMax slice" focusable="false">
+    <circle class="sun-halo" cx="845" cy="46" r="48"/><circle class="sun" cx="845" cy="46" r="27"/>
+    <circle class="spark" cx="110" cy="24" r="2.4"/><circle class="spark s2" cx="300" cy="14" r="1.8"/>
+    <circle class="spark s3" cx="520" cy="28" r="2.2"/><circle class="spark s2" cx="670" cy="15" r="1.6"/>
+    <path class="mt" d="M0,165 L0,92 L170,44 L340,86 L520,36 L700,80 L860,52 L1000,88 L1000,165 Z"/>
+    <path class="roof" d="M40,128 L110,100 L180,128 Z M200,132 L285,102 L370,132 Z M560,130 L640,102 L720,130 Z M740,134 L825,106 L910,134 Z"/>
+    <rect class="wall" x="62" y="128" width="96" height="26"/><rect class="wall" x="226" y="132" width="118" height="22"/>
+    <rect class="wall" x="584" y="130" width="112" height="24"/><rect class="wall" x="766" y="134" width="118" height="20"/>
+    <path class="roof" d="M400,118 L445,84 L490,118 Z"/><rect class="wall" x="418" y="118" width="54" height="34"/>
+    <path class="roof" d="M428,96 L445,74 L462,96 Z"/>
+    <path class="river" d="M-50,150 Q60,138 170,150 T390,150 T610,150 T830,150 T1050,150 L1050,165 L-50,165 Z"/>
+    <path class="river2" d="M-50,158 Q80,149 210,158 T470,158 T730,158 T990,158 L990,165 L-50,165 Z"/>
+  </svg>
+</header>
+<div class="wrap">
+<div class="legend" aria-label="標示說明" data-i18n-aria="legendAria">
+  <span class="badge must" data-i18n="badgeMust">★ 重點</span>
+  <span class="badge opt" data-i18n="badgeOpt">有時間再去</span>
+  <span class="badge hard" data-i18n="badgeHard">⏰ 硬性時間</span>
+  <span class="badge closed" data-i18n="badgeClosed">年末年始休館</span>
+  <span class="badge info" data-i18n="badgeInfo">虛線框 = 未確認</span>
+</div>
+<nav aria-label="頁內導覽" data-i18n-aria="navAria">
+  <a href="#closures" data-i18n="navClosures">休館總表</a><a href="#day1" data-i18n="navDay1">12/30 出發</a><a href="#day2" data-i18n="navDay2">12/31</a><a href="#day3" data-i18n="navDay3">1/1 初詣</a><a href="#day4" data-i18n="navDay4">1/2 回程</a><a href="#food" data-i18n="navFood">吃</a><a href="#tickets" data-i18n="navTickets">交通・票券</a><a href="#check" data-i18n="navCheck">未確認・來源</a>
+</nav>
+
+<section id="closures">
+  <h2 data-i18n="clH2"><span class="day">CHECK FIRST</span>年末年始休館總表</h2>
+  <p class="sub" data-i18n="clSub">這趟最重要的事：龍野的設施幾乎全在休館期內。城下町街道、神社寺院、公園戶外照常走，進館參觀要等下次。</p>
+  <div class="card">
+    <table>
+      <tr><th data-i18n="clTh1">地點</th><th data-i18n="clTh2">12/30–1/2 狀況</th></tr>
+      <tr><td data-i18n="clR1a">龍野城・聚遠亭・大正ロマン館・三木露風生家</td><td><span class="badge closed" data-i18n="clClosed1">12/29–1/3 休館</span></td></tr>
+      <tr><td data-i18n="clR2a">龍野歴史文化資料館</td><td><span class="badge closed" data-i18n="clClosed2">12/27–1/4 休館</span></td></tr>
+      <tr><td data-i18n="clR3a">霞城館</td><td><span class="badge closed" data-i18n="clClosed3">年末年始休館（約 12/28–1/4）</span></td></tr>
+      <tr><td data-i18n="clR4a">うすくち龍野醤油資料館</td><td><span class="badge closed" data-i18n="clClosed4">年末年始休館（確切日期未公告）</span></td></tr>
+      <tr><td data-i18n="clR5a">龍野公園動物園</td><td><span class="badge closed" data-i18n="clClosed1b">12/29–1/3 休園</span></td></tr>
+      <tr><td data-i18n="clR6a">姫路城・好古園</td><td data-i18n="clR6b"><span class="badge closed">12/29・30 休城</span> 12/31–1/2 開城 9:00–17:00（最終入城 16:00）</td></tr>
+      <tr><td data-i18n="clR7a">姫路市立動物園</td><td data-i18n="clR7b"><span class="badge closed">12/29–1/1 休園</span> 1/2 起正常開園</td></tr>
+      <tr><td data-i18n="clR8a">書写山圓教寺・纜車</td><td data-i18n="clR8b">年末年始特別運行：12/31 夜間、1/1 清晨初日出班次</td></tr>
+    </table>
+    <p><small data-i18n="clNote">所以這趟的玩法是：白天走城下町街道與揖保川、神社寺院拿御朱印，挑一天去姫路城或書写山，跨年夜與初詣交給神社。</small></p>
+  </div>
+</section>
+
+<section id="day1">
+  <h2 data-i18n="d1H2"><span class="day">DAY 1 · 12/30 週三</span>大阪 → 龍野，傍晚入住</h2>
+  <p class="sub" data-i18n="d1Sub">天氣多雲、最高約 10°C、降雨機率低。住宿 17:00 後才能入住，白天不用趕。</p>
+  <div class="card">
+    <h3 data-i18n="d1TlH3">⏰ 硬性時間軸</h3>
+    <ul class="tl">
+      <li><span class="t" data-i18n="tMove">移動</span><span class="d"><span data-i18n="d1Tl1">大阪站搭新快速往姫路約 <strong>1 小時</strong>，姫路轉姫新線約 <strong>20 分鐘</strong>到<strong>本竜野站</strong>，全程約 <strong>2 小時</strong>。姫新線約 30 分鐘一班，錯過要等。</span><br>
+      <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=JR%E6%9C%AC%E7%AB%9C%E9%87%8E%E9%A7%85" data-i18n="mapHonTatsuno">Google 地圖：本竜野駅</a></span></li>
+      <li><span class="t" data-i18n="tWarn">注意</span><span class="d"><span data-i18n="d1Tl2">城下町的車站是<strong>本竜野</strong>，不是山陽本線的竜野站（那邊走不到城下町）。本竜野站到城下町步行約 <strong>15–20 分鐘</strong>，過揖保川就是白壁街道。</span></span></li>
+      <li><span class="t">17:00–23:00</span><span class="d"><span data-i18n="d1Tl3"><strong>PERCH GUEST HOUSE</strong> 入住。地址：<strong>〒679-4166 兵庫県たつの市龍野町川原町218-1</strong>，就在城下町裡，步行可達各景點。</span><br>
+      <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=PERCH+GUEST+HOUSE+%E3%81%9F%E3%81%A4%E3%81%AE%E5%B8%82%E9%BE%8D%E9%87%8E%E7%94%BA%E5%B7%9D%E5%8E%9F%E7%94%BA218-1" data-i18n="mapPerch">Google 地圖：PERCH GUEST HOUSE</a></span></li>
+    </ul>
+    <p data-i18n="d1Opt"><span class="badge opt">有時間再去</span> 姫路城 12/30 休城，途中不用停姫路；提早到龍野就先走城下町街道、龍野公園與揖保川河畔，傍晚再入住。</p>
+    <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E9%87%8E%E5%9F%8E%E4%B8%8B%E7%94%BA+%E3%81%9F%E3%81%A4%E3%81%AE%E5%B8%82" data-i18n="mapTown">Google 地圖：龍野城下町</a>
+    <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E9%87%8E%E5%85%AC%E5%9C%92+%E3%81%9F%E3%81%A4%E3%81%AE%E5%B8%82" data-i18n="mapPark">Google 地圖：龍野公園</a>
+  </div>
+</section>
+
+<section id="day2">
+  <h2 data-i18n="d2H2"><span class="day river">DAY 2 · 12/31 週四</span>姫路城，或留在龍野跨年</h2>
+  <p class="sub" data-i18n="d2Sub">預報有雨（降雨機率約 80%）、最高約 9°C，出發前再確認。雨天就把戶外行程換成姫路城室內與車站周邊。</p>
+  <div class="grid two">
+    <div class="card river">
+      <h3 data-i18n="d2H3a"><span class="badge must">★ 首選</span> 姫路城（12/31 開城）</h3>
+      <ul>
+        <li data-i18n="d2Li1">開城 <span class="time">9:00–17:00</span>，最終入城 <strong>16:00</strong>；入城料大人 <strong>¥2,500</strong>，與好古園共通券 ¥2,600。</li>
+        <li data-i18n="d2Li2">本竜野→姫路約 20 分鐘，姫路站步行約 20 分鐘到城。年末人潮可能多，早上出發比較從容。</li>
+        <li data-i18n="d2Li3">大天守 2026 年 7 月起有保存修理工事鷹架（預計到 2027 年 7 月），外觀與動線受影響，心理先有底。</li>
+      </ul>
+      <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E5%A7%AB%E8%B7%AF%E5%9F%8E" data-i18n="mapHimejiCastle">Google 地圖：姫路城</a>
+      <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E5%A5%BD%E5%8F%A4%E5%9C%92+%E5%A7%AB%E8%B7%AF" data-i18n="mapKokoen">Google 地圖：好古園</a>
+    </div>
+    <div class="card">
+      <h3 data-i18n="d2H3b">跨年夜選項</h3>
+      <ul>
+        <li data-i18n="d2Li4"><strong>書写山圓教寺除夜之鐘</strong>：纜車 12/31 夜間運行 21:00–翌 2:00（上山末班 1/1 0:00），除夜之鐘 23:50 起。姫路站搭神姫巴士約 30 分鐘到纜車山麓，山上還要走約 20 分鐘。纜車來回 ¥1,200。回程深夜巴士班次未確認，要去先查好。</li>
+        <li data-i18n="d2Li5"><strong>留在龍野</strong>：神社寺院二年詣り（跨年參拜），或早點休息，1/1 清晨再初詣。雨天選這個最輕鬆。</li>
+      </ul>
+      <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E6%9B%B8%E5%86%99%E5%B1%B1%E5%9C%93%E6%95%99%E5%AF%BA" data-i18n="mapShosha">Google 地圖：書写山圓教寺</a>
+    </div>
+  </div>
+</section>
+
+<section id="day3">
+  <h2 data-i18n="d3H2"><span class="day">DAY 3 · 1/1 週五</span>初詣與御朱印</h2>
+  <p class="sub" data-i18n="d3Sub">多雲、最高約 10°C、風強。日出約 7:09。設施仍休館，今天是神社寺院與街道的日子。</p>
+  <div class="card">
+    <h3 data-i18n="d3H3">龍野的初詣與御朱印</h3>
+    <ul>
+      <li data-i18n="d3Li1"><span class="badge must">★ 重點</span> <strong>粒坐天照神社</strong>（いいぼにますあまてらす）：播磨三大社之一，御朱印有（多為書置き，社務所不在時可能是自助式，備小零錢）。</li>
+      <li data-i18n="d3Li2"><strong>如来寺</strong>：城下町內的西山浄土宗寺院，御朱印有（書置き）。</li>
+      <li data-i18n="d3Li3"><strong>龍野神社</strong>：龍野城旁、祭脇坂家藩祖。參拜可以，但據查<strong>沒有御朱印</strong>，不要白等。</li>
+      <li data-i18n="d3Li4"><strong>野見宿禰神社</strong>：相撲之祖的墓所一帶，龍野公園上方展望台可看城下町與揖保川，初日出候選地（過去有元旦登山活動，今年是否舉辦未確認）。</li>
+    </ul>
+    <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E7%B2%92%E5%9D%90%E5%A4%A9%E7%85%A7%E7%A5%9E%E7%A4%BE" data-i18n="mapTsubuza">Google 地圖：粒坐天照神社</a>
+    <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E5%A6%82%E6%9D%A5%E5%AF%BA+%E3%81%9F%E3%81%A4%E3%81%AE%E5%B8%82" data-i18n="mapNyoraiji">Google 地圖：如来寺</a>
+    <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E9%87%8E%E7%A5%9E%E7%A4%BE" data-i18n="mapTatsunoJinja">Google 地圖：龍野神社</a>
+    <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E9%87%8E%E8%A6%8B%E5%AE%BF%E7%A6%B0%E7%A5%9E%E7%A4%BE" data-i18n="mapNomi">Google 地圖：野見宿禰神社</a>
+    <p><small data-i18n="d3Note">初詣人潮與御朱印授與時間各社不同、未逐一確認；元旦上午去，社務所有人的機率最高。</small></p>
+  </div>
+  <div class="card river">
+    <h3 data-i18n="d3H3b"><span class="badge opt">有時間再去</span> 赤穂大石神社</h3>
+    <p data-i18n="d3Ako">忠臣蔵四十七士的神社，初詣三が日約 15 萬人、元旦參拜到 20:00，御朱印多種。播州赤穂站步行約 15 分鐘；從龍野過去要經姫路轉赤穂線，單程約 1 小時出頭，人多要有心理準備。</p>
+    <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E8%B5%A4%E7%A9%82%E5%A4%A7%E7%9F%B3%E7%A5%9E%E7%A4%BE" data-i18n="mapAko">Google 地圖：赤穂大石神社</a>
+  </div>
+</section>
+
+<section id="day4">
+  <h2 data-i18n="d4H2"><span class="day river">DAY 4 · 1/2 週六</span>退房，往大阪方向</h2>
+  <p class="sub" data-i18n="d4Sub">多雲、最高約 6°C、風強體感冷。退房 9:00–11:00。</p>
+  <div class="card">
+    <ul>
+      <li data-i18n="d4Li1"><span class="badge must">★ 重點</span> <strong>姫路市立動物園</strong> 1/2 起正常開園（9:00–17:00，最終入園 16:30），就在姫路城三之丸旁邊；1/2–1/3 前 350 名有干支根付小禮物。回程順路停姫路剛好。</li>
+      <li data-i18n="d4Li2">姫路城 1/2 也開城，12/31 沒去成可以這天補；動物園＋城排同一天要早出發。</li>
+      <li data-i18n="d4Li3">回程：本竜野→姫路約 20 分鐘，姫路→大阪新快速約 1 小時。姫新線約 30 分鐘一班，先看好班次再退房。</li>
+    </ul>
+    <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E5%A7%AB%E8%B7%AF%E5%B8%82%E7%AB%8B%E5%8B%95%E7%89%A9%E5%9C%92" data-i18n="mapZoo">Google 地圖：姫路市立動物園</a>
+    <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=JR%E5%A7%AB%E8%B7%AF%E9%A7%85" data-i18n="mapHimejiStation">Google 地圖：JR 姫路駅</a>
+  </div>
+</section>
+
+<section id="food">
+  <h2 data-i18n="foodH2"><span class="day">FOOD</span>吃：素麵、醤油，簡單就好</h2>
+  <p class="sub" data-i18n="foodSub">龍野名物是揖保乃糸素麵與淡口醤油。但年末年始多數店休假，先講清楚再挑。</p>
+  <div class="grid two">
+    <div class="card">
+      <h3 data-i18n="foodH3a">名物，但這幾天多半吃不到</h3>
+      <ul>
+        <li data-i18n="foodLi1"><strong>クラテラスたつの</strong>（大正ロマン館內，醤油蔵發酵午餐）：年末年始休業。</li>
+        <li data-i18n="foodLi2"><strong>レストラン庵</strong>（そうめんの里，鯛そうめん）：12/28–1/4 休業。</li>
+        <li data-i18n="foodLi3"><strong>そうめん＆コーヒー すずむら</strong>（城下町大手，にゅうめん）：不定休，年末年始是否營業未確認，路過有開就吃。</li>
+      </ul>
+      <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E3%81%9D%E3%81%86%E3%82%81%E3%82%93%EF%BC%86%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC+%E3%81%99%E3%81%9A%E3%82%80%E3%82%89+%E3%81%9F%E3%81%A4%E3%81%AE" data-i18n="mapSuzumura">Google 地圖：すずむら</a>
+    </div>
+    <div class="card river">
+      <h3 data-i18n="foodH3b">實際解法</h3>
+      <ul>
+        <li data-i18n="foodLi4">12/30 抵達後先補給：本竜野站周邊與城下町有超市（マックスバリュ龍野店、龍野西店等）與便利商店，年末年始營業時間可能縮短，12/31 前買好跨年夜與元旦的份。</li>
+        <li data-i18n="foodLi5">姫路站周邊餐廳選擇多，12/31 與 1/2 去姫路那兩天把正餐排在姫路。</li>
+        <li data-i18n="foodLi6">牡蠣是播磨灘冬名物（赤穂・室津），但室津無鐵道、社區巴士年末年始停駛，沒車不建議硬去。</li>
+      </ul>
+      <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E3%83%9E%E3%83%83%E3%82%AF%E3%82%B9%E3%83%90%E3%83%AA%E3%83%A5%E9%BE%8D%E9%87%8E%E5%BA%97" data-i18n="mapMaxvalu">Google 地圖：マックスバリュ龍野店</a>
+    </div>
+  </div>
+</section>
+
+<section id="tickets">
+  <h2 data-i18n="tkH2"><span class="day">TRANSPORT</span>交通・票券：刷 IC 就好</h2>
+  <p class="sub" data-i18n="tkSub">這一帶沒有值得買的周遊券，不用研究。</p>
+  <div class="card">
+    <h3 data-i18n="tkH3">JR 刷 IC，姫新線注意班距</h3>
+    <ul>
+      <li data-i18n="tkLi1">大阪⇔本竜野全程 JR 刷 IC，單程約 ¥1,980（查證時票價，出發前以車站公告為準）。</li>
+      <li data-i18n="tkLi2">姫新線約 <strong>30 分鐘一班</strong>，本竜野站無站員（自動售票機與みどりの券売機プラス），窗口業務在姫路先辦。</li>
+      <li data-i18n="tkLi3">たつの市社區巴士平日・週六行駛，<strong>週日・假日與年末年始停駛</strong>，這趟基本靠步行＋JR。</li>
+      <li data-i18n="tkLi4">以前的神戸・姫路デジタルパス是 2023 年期間限定，已結束；阪神山陽シーサイド1day（¥2,400）只在大阪⇔姫路當天來回才划算，這趟住三晚用不到。</li>
+    </ul>
+  </div>
+</section>
+
+<section id="check">
+  <h2 data-i18n="ckH2"><span class="day">CHECK</span>未確認清單・來源</h2>
+  <div class="card unconfirmed">
+    <h3 data-i18n="ckH3">未確認（現場為準）</h3>
+    <ul>
+      <li data-i18n="ckLi1">うすくち龍野醤油資料館與霞城館年末年始休館的確切起訖日（官方只寫年末年始）。</li>
+      <li data-i18n="ckLi2">各神社寺院初詣人潮、御朱印授與時間與跨年夜開放狀況。</li>
+      <li data-i18n="ckLi3">書写山跨年夜回程巴士（姫路站方向）深夜班次。</li>
+      <li data-i18n="ckLi4">すずむら等城下町小店年末年始營業、超市縮短營業時間。</li>
+      <li data-i18n="ckLi5">野見宿禰展望台元旦初日出活動今年是否舉辦。</li>
+      <li data-i18n="ckLi6">天氣為 12/26 查的預報（12/31 有雨），出發前再看一次。</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3 data-i18n="srcH3">來源</h3>
+    <ul class="src">
+      <li><a target="_blank" rel="noopener" href="https://www.city.tatsuno.lg.jp/soshiki/1026/gyomu/2/1/2831.html" data-i18n="srcCastle">たつの市 龍野城（公式）</a></li>
+      <li><a target="_blank" rel="noopener" href="https://www.city.tatsuno.lg.jp/soshiki/1028/gyomu/7/2_1/1609.html" data-i18n="srcRoman">たつの市 大正ロマン館（公式）</a></li>
+      <li><a target="_blank" rel="noopener" href="https://www.city.tatsuno.lg.jp/kanko-bunka-sports/rekishibunkashiryokan/10/4901.html" data-i18n="srcMuseum">龍野歴史文化資料館 ご利用案内（公式）</a></li>
+      <li><a target="_blank" rel="noopener" href="https://www.higashimaru.co.jp/enjoy/museum/museum03.html" data-i18n="srcSoy">ヒガシマル醤油 うすくち龍野醤油資料館（公式）</a></li>
+      <li><a target="_blank" rel="noopener" href="https://www.city.tatsuno.lg.jp/soshiki/1026/gyomu/2/1/1707.html" data-i18n="srcZooT">たつの市 龍野公園動物園（公式）</a></li>
+      <li><a target="_blank" rel="noopener" href="https://www.city.himeji.lg.jp/shisei/0000034820.html" data-i18n="srcHimeji">姫路市 姫路城・年末年始のお知らせ（公式）</a></li>
+      <li><a target="_blank" rel="noopener" href="https://www.city.himeji.lg.jp/dobutuen/0000035030.html" data-i18n="srcZooH">姫路市立動物園 年末年始の開園日（公式）</a></li>
+      <li><a target="_blank" rel="noopener" href="https://weather.com/jp/%E5%85%B5%E5%BA%AB%E7%9C%8C/city/%E3%81%9F%E3%81%A4%E3%81%AE%E5%B8%82/tenday" data-i18n="srcWeather">weather.com たつの市 10 日預報</a></li>
+    </ul>
+  </div>
+</section>
+<footer data-i18n="footerNote">這份行程是選項池，不是時刻表。好玩就多待，只守硬性時間（入住、最終入城、電車班距）。</footer>
+</div>
+<script>
+(function(){
+  var JA = {
+    langSwitchAria:'言語切替', legendAria:'表示の説明', navAria:'ページ内ナビ',
+    heroDate:'2026 · 12/30（水）– 2027 · 1/2（土）',
+    heroTitle:'兵庫・龍野で年越し',
+    heroIntro:'醤油とそうめんの城下町に3泊して、ゆっくり年越し。候補リスト方式で、決まった時刻だけ明記。年末年始の休館を先に知らせる。',
+    heroVerified:'情報確認：2026-12-26、公式情報優先。ダイヤと現地状況は当日の案内が優先。',
+    badgeMust:'★ おすすめ', badgeOpt:'時間があれば', badgeHard:'⏰ 決まった時刻', badgeClosed:'年末年始休館', badgeInfo:'破線枠 = 未確認',
+    navClosures:'休館一覧', navDay1:'12/30 出発', navDay2:'12/31', navDay3:'1/1 初詣', navDay4:'1/2 帰路', navFood:'食事', navTickets:'交通・きっぷ', navCheck:'未確認・出典',
+    clH2:'<span class="day">CHECK FIRST</span>年末年始の休館一覧',
+    clSub:'この旅で一番大事なこと：龍野の施設はほぼ全て休館期間中。城下町の街並み、神社仏閣、公園の屋外は歩ける。館内見学は次回へ。',
+    clTh1:'場所', clTh2:'12/30–1/2 の状況',
+    clR1a:'龍野城・聚遠亭・大正ロマン館・三木露風生家', clClosed1:'12/29–1/3 休館',
+    clR2a:'龍野歴史文化資料館', clClosed2:'12/27–1/4 休館',
+    clR3a:'霞城館', clClosed3:'年末年始休館（おおよそ12/28–1/4）',
+    clR4a:'うすくち龍野醤油資料館', clClosed4:'年末年始休館（正確な日程は未公表）',
+    clR5a:'龍野公園動物園', clClosed1b:'12/29–1/3 休園',
+    clR6a:'姫路城・好古園', clR6b:'<span class="badge closed">12/29・30 休城</span> 12/31–1/2 開城 9:00–17:00（最終入城16:00）',
+    clR7a:'姫路市立動物園', clR7b:'<span class="badge closed">12/29–1/1 休園</span> 1/2から通常開園',
+    clR8a:'書写山圓教寺・ロープウェイ', clR8b:'年末年始の特別運行：12/31夜間、1/1早朝の初日の出便',
+    clNote:'この旅の楽しみ方：昼は城下町の街並みと揖保川、神社仏閣で御朱印。1日は姫路城か書写山へ。年越しと初詣は神社で。',
+    d1H2:'<span class="day">DAY 1 · 12/30 水</span>大阪 → 龍野、夕方チェックイン',
+    d1Sub:'曇り、最高約10°C、降水確率低。宿は17:00以降チェックイン。昼間は急がなくてよい。',
+    d1TlH3:'⏰ 決まった時刻', tMove:'移動', tWarn:'注意',
+    d1Tl1:'大阪駅から新快速で姫路まで約<strong>1時間</strong>、姫路で姫新線に乗り換えて約<strong>20分</strong>で<strong>本竜野駅</strong>。全体で約<strong>2時間</strong>。姫新線は約30分に1本。',
+    mapHonTatsuno:'Googleマップ：本竜野駅',
+    d1Tl2:'城下町の最寄りは<strong>本竜野</strong>。山陽本線の竜野駅ではない（そちらからは歩けない）。本竜野駅から城下町まで徒歩約<strong>15–20分</strong>、揖保川を渡れば白壁の街並み。',
+    d1Tl3:'<strong>PERCH GUEST HOUSE</strong> チェックイン。住所：<strong>〒679-4166 兵庫県たつの市龍野町川原町218-1</strong>。城下町の中にあり、各スポットへ徒歩圏。',
+    mapPerch:'Googleマップ：PERCH GUEST HOUSE',
+    d1Opt:'<span class="badge opt">時間があれば</span> 姫路城は12/30休城なので途中下車は不要。早く着いたら城下町の街並み、龍野公園、揖保川沿いを歩いて、夕方チェックイン。',
+    mapTown:'Googleマップ：龍野城下町', mapPark:'Googleマップ：龍野公園',
+    d2H2:'<span class="day river">DAY 2 · 12/31 木</span>姫路城、または龍野で年越し',
+    d2Sub:'雨の予報（降水確率約80%）、最高約9°C。出発前に再確認。雨なら屋外を姫路城の屋内と駅周辺に振り替える。',
+    d2H3a:'<span class="badge must">★ おすすめ</span> 姫路城（12/31開城）',
+    d2Li1:'開城 <span class="time">9:00–17:00</span>、最終入城<strong>16:00</strong>。入城料 大人<strong>¥2,500</strong>、好古園との共通券 ¥2,600。',
+    d2Li2:'本竜野→姫路 約20分、姫路駅から城まで徒歩約20分。年末は混む可能性があるので午前出発が安心。',
+    d2Li3:'大天守は2026年7月から保存修理工事の足場（2027年7月まで予定）。外観と動線に影響あり。',
+    mapHimejiCastle:'Googleマップ：姫路城', mapKokoen:'Googleマップ：好古園',
+    d2H3b:'年越しの選択肢',
+    d2Li4:'<strong>書写山圓教寺の除夜の鐘</strong>：ロープウェイは12/31夜間運行21:00–翌2:00（上り最終は1/1 0:00）、除夜の鐘は23:50から。姫路駅から神姫バス約30分で山麓、山上からさらに徒歩約20分。ロープウェイ往復 ¥1,200。深夜の帰りバスは未確認、行くなら先に調べる。',
+    d2Li5:'<strong>龍野に残る</strong>：神社仏閣で二年詣り、または早めに休んで1/1早朝に初詣。雨の日はこれが一番楽。',
+    mapShosha:'Googleマップ：書写山圓教寺',
+    d3H2:'<span class="day">DAY 3 · 1/1 金</span>初詣と御朱印',
+    d3Sub:'曇り、最高約10°C、風が強い。日の出 約7:09。施設は休館中、今日は神社仏閣と街歩きの日。',
+    d3H3:'龍野の初詣と御朱印',
+    d3Li1:'<span class="badge must">★ おすすめ</span> <strong>粒坐天照神社</strong>（いいぼにますあまてらす）：播磨三大社の一つ。御朱印あり（書置き中心、社務所不在時はセルフ式の場合あり。小銭を用意）。',
+    d3Li2:'<strong>如来寺</strong>：城下町内の西山浄土宗の寺。御朱印あり（書置き）。',
+    d3Li3:'<strong>龍野神社</strong>：龍野城のそば、脇坂家の藩祖を祀る。参拝はできるが、調べた限り<strong>御朱印はない</strong>。',
+    d3Li4:'<strong>野見宿禰神社</strong>：相撲の祖の墓所一帯。龍野公園上の展望台から城下町と揖保川が見渡せる。初日の出の候補（過去に元旦登山あり。今年の開催は未確認）。',
+    mapTsubuza:'Googleマップ：粒坐天照神社', mapNyoraiji:'Googleマップ：如来寺', mapTatsunoJinja:'Googleマップ：龍野神社', mapNomi:'Googleマップ：野見宿禰神社',
+    d3Note:'初詣の混雑と御朱印の授与時間は各社で異なり、個別には未確認。元旦午前が社務所に人がいる可能性が一番高い。',
+    d3H3b:'<span class="badge opt">時間があれば</span> 赤穂大石神社',
+    d3Ako:'忠臣蔵四十七士の神社。三が日の初詣は約15万人、元旦は20:00まで参拝可、御朱印も多種。播州赤穂駅から徒歩約15分。龍野からは姫路経由で赤穂線、片道1時間強。混雑覚悟で。',
+    mapAko:'Googleマップ：赤穂大石神社',
+    d4H2:'<span class="day river">DAY 4 · 1/2 土</span>チェックアウト、大阪方面へ',
+    d4Sub:'曇り、最高約6°C、風が強く体感は寒い。チェックアウト 9:00–11:00。',
+    d4Li1:'<span class="badge must">★ おすすめ</span> <strong>姫路市立動物園</strong>は1/2から通常開園（9:00–17:00、最終入園16:30）。姫路城三の丸のすぐそば。1/2–1/3は先着350人に干支根付のプレゼント。帰路に姫路で途中下車がちょうどよい。',
+    d4Li2:'姫路城も1/2開城。12/31に行けなければこの日に。動物園と城を同じ日に回すなら早めに出発。',
+    d4Li3:'帰路：本竜野→姫路 約20分、姫路→大阪 新快速 約1時間。姫新線は約30分に1本、時刻を見てからチェックアウト。',
+    mapZoo:'Googleマップ：姫路市立動物園', mapHimejiStation:'Googleマップ：JR姫路駅',
+    foodH2:'<span class="day">FOOD</span>食事：そうめんと醤油、軽くで十分',
+    foodSub:'龍野の名物は揖保乃糸と淡口醤油。ただし年末年始は多くの店が休む。先に知ってから選ぶ。',
+    foodH3a:'名物だが、この期間はほぼ食べられない',
+    foodLi1:'<strong>クラテラスたつの</strong>（大正ロマン館内、醤油蔵の発酵ランチ）：年末年始休業。',
+    foodLi2:'<strong>レストラン庵</strong>（そうめんの里、鯛そうめん）：12/28–1/4休業。',
+    foodLi3:'<strong>そうめん＆コーヒー すずむら</strong>（城下町・大手、にゅうめん）：不定休。年末年始の営業は未確認、開いていたら入る。',
+    mapSuzumura:'Googleマップ：すずむら',
+    foodH3b:'現実的な解決策',
+    foodLi4:'12/30に着いたらまず買い出し。本竜野駅周辺と城下町にスーパー（マックスバリュ龍野店・龍野西店など）とコンビニがある。年末年始は営業時間が短くなる場合があるので、12/31までに年越しと元旦の分を買っておく。',
+    foodLi5:'姫路駅周辺は飲食店が多い。12/31と1/2の姫路の日は、食事を姫路に寄せる。',
+    foodLi6:'牡蠣は播磨灘の冬の名物（赤穂・室津）だが、室津は鉄道がなくコミュニティバスも年末年始運休。車なしでは無理に行かない。',
+    mapMaxvalu:'Googleマップ：マックスバリュ龍野店',
+    tkH2:'<span class="day">TRANSPORT</span>交通・きっぷ：ICで十分',
+    tkSub:'このエリアに買う価値のある周遊券はない。調べなくてよい。',
+    tkH3:'JRはIC、姫新線は本数に注意',
+    tkLi1:'大阪⇔本竜野は全区間JR、IC利用可。片道 約¥1,980（確認時点の運賃。出発前に駅の案内で再確認）。',
+    tkLi2:'姫新線は約<strong>30分に1本</strong>。本竜野駅は無人（自動券売機とみどりの券売機プラス）。窓口の用事は姫路で先に済ませる。',
+    tkLi3:'たつの市コミュニティバスは平日・土曜運行、<strong>日曜・祝日と年末年始は運休</strong>。この旅は徒歩＋JRが基本。',
+    tkLi4:'神戸・姫路デジタルパスは2023年の期間限定で終了。阪神山陽シーサイド1day（¥2,400）は大阪⇔姫路の日帰り往復でないと割に合わず、3泊のこの旅では不要。',
+    ckH2:'<span class="day">CHECK</span>未確認リスト・出典',
+    ckH3:'未確認（現地優先）',
+    ckLi1:'うすくち龍野醤油資料館と霞城館の年末年始休館の正確な開始・終了日（公式は「年末年始」のみ）。',
+    ckLi2:'各神社仏閣の初詣の混雑、御朱印授与時間、年越し夜の開放状況。',
+    ckLi3:'書写山の年越し夜、姫路駅方面への深夜バス。',
+    ckLi4:'すずむらなど城下町の小さい店の年末年始営業、スーパーの短縮営業。',
+    ckLi5:'野見宿禰展望台の元旦・初日の出イベントが今年あるかどうか。',
+    ckLi6:'天気は12/26確認の予報（12/31は雨）。出発前に再確認。',
+    srcH3:'出典',
+    srcCastle:'たつの市 龍野城（公式）', srcRoman:'たつの市 大正ロマン館（公式）', srcMuseum:'龍野歴史文化資料館 ご利用案内（公式）',
+    srcSoy:'ヒガシマル醤油 うすくち龍野醤油資料館（公式）', srcZooT:'たつの市 龍野公園動物園（公式）',
+    srcHimeji:'姫路市 姫路城・年末年始のお知らせ（公式）', srcZooH:'姫路市立動物園 年末年始の開園日（公式）',
+    srcWeather:'weather.com たつの市 10日間予報',
+    footerNote:'この旅程は候補リストで、時間割ではない。楽しければ長く滞在し、決まった時刻（チェックイン、最終入城、列車の本数）だけ守ればよい。'
+  };
+  var TITLES = {'zh-Hant':'兵庫龍野跨年四天三夜｜12/30–1/2','ja':'兵庫・龍野で年越し 3泊4日｜12/30–1/2'};
+  var STORAGE_KEY = 'tatsuno-lang';
+  var i18nEls = Array.prototype.slice.call(document.querySelectorAll('[data-i18n]'));
+  i18nEls.forEach(function(el){ el._zhHtml = el.innerHTML; });
+  var ariaEls = Array.prototype.slice.call(document.querySelectorAll('[data-i18n-aria]'));
+  ariaEls.forEach(function(el){ el._zhAria = el.getAttribute('aria-label'); });
+  var langBtns = Array.prototype.slice.call(document.querySelectorAll('[data-lang-btn]'));
+  function applyLang(lang){
+    var current = (lang === 'ja') ? 'ja' : 'zh-Hant';
+    document.documentElement.lang = current;
+    document.title = TITLES[current];
+    i18nEls.forEach(function(el){
+      var key = el.getAttribute('data-i18n');
+      el.innerHTML = (current === 'ja' && JA[key] !== undefined) ? JA[key] : el._zhHtml;
+    });
+    ariaEls.forEach(function(el){
+      var key = el.getAttribute('data-i18n-aria');
+      el.setAttribute('aria-label', (current === 'ja' && JA[key] !== undefined) ? JA[key] : el._zhAria);
+    });
+    langBtns.forEach(function(btn){
+      btn.setAttribute('aria-pressed', btn.getAttribute('data-lang-btn') === current ? 'true' : 'false');
+    });
+  }
+  function detectLang(){
+    var stored = null;
+    try { stored = window.localStorage.getItem(STORAGE_KEY); } catch(e) { stored = null; }
+    if (stored === 'ja' || stored === 'zh-Hant') return stored;
+    var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
+    var first = String(langs[0] || '').toLowerCase();
+    if (first.indexOf('ja') === 0) return 'ja';
+    return 'zh-Hant';
+  }
+  langBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var lang = btn.getAttribute('data-lang-btn');
+      applyLang(lang);
+      try { window.localStorage.setItem(STORAGE_KEY, lang); } catch(e) {}
+    });
+  });
+  applyLang(detectLang());
+})();
+</script>
+</body>
+</html>
