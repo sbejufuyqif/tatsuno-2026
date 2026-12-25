@@ -44,7 +44,7 @@ a{color:var(--soy2)}
 .hero{position:relative;overflow:hidden;color:var(--ink);
  background:linear-gradient(180deg,var(--paper2),var(--paper) 70%);
  border-bottom:6px solid var(--wood);
- padding:0 22px 132px}
+ padding:0 22px 172px}
 .hero::before{ /* noren: hanging cloth panels with slits */
  content:"";position:absolute;top:0;left:0;right:0;height:64px;z-index:3;pointer-events:none;
  background:
@@ -57,15 +57,44 @@ a{color:var(--soy2)}
 .hero>*{position:relative;z-index:2}
 .hero-inner{padding-top:92px;max-width:620px;padding-right:58px}
 @media(max-width:560px){.hero-inner{padding-right:48px}}
-.hero-art{position:absolute;inset:auto 0 0 0;width:100%;height:150px;z-index:1;pointer-events:none}
-.hero-art .sun{fill:#d63c22}.hero-art .sun-halo{fill:#e8a812;opacity:.25}
-.hero-art .mt{fill:color-mix(in srgb,var(--tile) 55%,transparent)}
-.hero-art .roof{fill:var(--tile)}
-.hero-art .wall{fill:#fdfaf1}
-@media(prefers-color-scheme:dark){.hero-art .wall{fill:#3a2c1a}.hero-art .roof{fill:#22262b}}
-.hero-art .river{fill:var(--river2);opacity:.45}
-.hero-art .river2{fill:var(--river2);opacity:.6}
-.hero-art .spark{fill:var(--gold)}
+.hero-art{position:absolute;inset:auto 0 0 0;width:100%;height:196px;z-index:1;pointer-events:none}
+.hero-art [class]{stroke-linejoin:round;stroke-linecap:round}
+.sc-sun{fill:#d63c22}.sc-halo{fill:#e8a812;opacity:.22}
+.sc-cloud{fill:none;stroke:#b9a888;stroke-width:3;opacity:.65}
+.sc-mt{fill:#9db4ac;opacity:.55}.sc-mt2{fill:#7d9a92;opacity:.5}
+.sc-wall{fill:#fdfaf1;stroke:#3a2c1c;stroke-width:3}
+.sc-wall2{fill:#f3e9d2;stroke:#3a2c1c;stroke-width:3}
+.sc-wood{fill:#8a5a33;stroke:#3a2c1c;stroke-width:3}
+.sc-wood2{fill:#6e4423;stroke:#3a2c1c;stroke-width:3}
+.sc-roof{fill:#3d454e;stroke:#232a31;stroke-width:3}
+.sc-roof2{fill:#525c66;stroke:#232a31;stroke-width:3}
+.sc-stone{fill:#a89a83;stroke:#3a2c1c;stroke-width:3}
+.sc-win{fill:#4a3826}
+.sc-lattice{stroke:#3a2c1c;stroke-width:2;fill:none}
+.sc-door{fill:#5a3319;stroke:#3a2c1c;stroke-width:3}
+.sc-noren{fill:#33506e;stroke:#1d2f45;stroke-width:2.5}
+.sc-tree{fill:#5d8a5a;stroke:#33502f;stroke-width:3}
+.sc-trunk{stroke:#5a4028;stroke-width:5;fill:none}
+.sc-lamp{fill:#e8a812;stroke:#3a2c1c;stroke-width:2.5}
+.sc-lantern-r{fill:#d63c22;stroke:#7c1d0e;stroke-width:2.5}
+.sc-lantern-y{fill:#e8a812;stroke:#7a5206;stroke-width:2.5}
+.sc-pole{stroke:#3a2c1c;stroke-width:3.5;fill:none}
+.sc-river{fill:#3b918a;opacity:.85}
+.sc-river-line{stroke:#fdfaf1;stroke-width:3;fill:none;opacity:.75}
+.sc-glow{fill:#ffd98a;opacity:0}
+@media(prefers-color-scheme:dark){
+ .sc-cloud{stroke:#5a6a7a}.sc-mt{fill:#2c3e3a;opacity:.8}.sc-mt2{fill:#22332f;opacity:.85}
+ .sc-wall{fill:#6b5844;stroke:#14100a}.sc-wall2{fill:#5d4c39;stroke:#14100a}
+ .sc-wood{fill:#4a3018;stroke:#14100a}.sc-wood2{fill:#3a2513;stroke:#14100a}
+ .sc-roof{fill:#22262b;stroke:#0d0f12}.sc-roof2{fill:#2e343b;stroke:#0d0f12}
+ .sc-stone{fill:#4d4436;stroke:#14100a}
+ .sc-win{fill:#ffd98a}
+ .sc-lattice{stroke:#14100a}.sc-door{fill:#2e1a0c;stroke:#14100a}
+ .sc-noren{fill:#22384f;stroke:#0f1c2a}
+ .sc-tree{fill:#2f4a30;stroke:#16240f}.sc-trunk{stroke:#241708}
+ .sc-river{fill:#1d4a47;opacity:.95}.sc-river-line{opacity:.35}
+ .sc-glow{opacity:.35}.sc-sun{fill:#e8e2d2}.sc-halo{fill:#e8e2d2;opacity:.14}
+}
 /* vertical hanging scroll label, right side */
 .hero-scroll{position:absolute;top:84px;right:20px;z-index:3;pointer-events:none;
  writing-mode:vertical-rl;font-family:var(--serif);font-weight:700;letter-spacing:.42em;
@@ -241,18 +270,89 @@ footer::after{content:"";display:block;height:32px;margin:16px auto 0;max-width:
   <p data-i18n="heroIntro">醤油與素麵的城下町，住三晚慢慢跨年。選項池排法，只標硬性時間；年末年始休館的先講清楚。</p>
   <p class="verified" data-i18n="heroVerified">資料查證：2026-12-26，官方來源優先；班次與現場狀況以當日公告為準。</p>
   </div>
-  <svg class="hero-art" aria-hidden="true" viewBox="0 0 1000 165" preserveAspectRatio="xMidYMax slice" focusable="false">
-    <circle class="sun-halo" cx="845" cy="46" r="48"/><circle class="sun" cx="845" cy="46" r="27"/>
-    <circle class="spark" cx="110" cy="24" r="2.4"/><circle class="spark s2" cx="300" cy="14" r="1.8"/>
-    <circle class="spark s3" cx="520" cy="28" r="2.2"/><circle class="spark s2" cx="670" cy="15" r="1.6"/>
-    <path class="mt" d="M0,165 L0,92 L170,44 L340,86 L520,36 L700,80 L860,52 L1000,88 L1000,165 Z"/>
-    <path class="roof" d="M40,128 L110,100 L180,128 Z M200,132 L285,102 L370,132 Z M560,130 L640,102 L720,130 Z M740,134 L825,106 L910,134 Z"/>
-    <rect class="wall" x="62" y="128" width="96" height="26"/><rect class="wall" x="226" y="132" width="118" height="22"/>
-    <rect class="wall" x="584" y="130" width="112" height="24"/><rect class="wall" x="766" y="134" width="118" height="20"/>
-    <path class="roof" d="M400,118 L445,84 L490,118 Z"/><rect class="wall" x="418" y="118" width="54" height="34"/>
-    <path class="roof" d="M428,96 L445,74 L462,96 Z"/>
-    <path class="river" d="M-50,150 Q60,138 170,150 T390,150 T610,150 T830,150 T1050,150 L1050,165 L-50,165 Z"/>
-    <path class="river2" d="M-50,158 Q80,149 210,158 T470,158 T730,158 T990,158 L990,165 L-50,165 Z"/>
+  <svg class="hero-art" aria-hidden="true" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice" focusable="false">
+    <!-- sky -->
+    <circle class="sc-halo" cx="842" cy="44" r="46"/><circle class="sc-sun" cx="842" cy="44" r="26"/>
+    <path class="sc-cloud" d="M120,52 q18,-16 38,-6 q10,-14 30,-8 q20,4 22,14"/>
+    <path class="sc-cloud" d="M470,34 q16,-14 34,-5 q9,-12 27,-7 q18,4 20,12"/>
+    <path class="sc-cloud" d="M1010,66 q15,-13 32,-5 q8,-11 25,-6 q16,3 18,11"/>
+    <!-- mountains -->
+    <path class="sc-mt" d="M0,196 L0,128 Q150,78 300,112 Q450,66 600,104 Q760,60 920,100 Q1070,72 1200,116 L1200,196 Z"/>
+    <path class="sc-mt2" d="M0,196 L0,152 Q200,112 420,140 Q640,104 860,136 Q1040,112 1200,146 L1200,196 Z"/>
+    <!-- Tatsuno castle yagura (background, centre-right) -->
+    <g>
+      <path class="sc-stone" d="M688,196 L706,152 L806,152 L824,196 Z"/>
+      <path class="sc-lattice" d="M706,168 L812,168 M700,182 L818,182"/>
+      <rect class="sc-wall" x="714" y="118" width="84" height="36"/>
+      <rect class="sc-win" x="728" y="130" width="12" height="14"/><rect class="sc-win" x="750" y="130" width="12" height="14"/><rect class="sc-win" x="772" y="130" width="12" height="14"/>
+      <path class="sc-roof" d="M700,120 Q756,104 812,120 L800,106 L712,106 Z"/>
+      <rect class="sc-wall" x="730" y="82" width="52" height="26"/>
+      <rect class="sc-win" x="748" y="90" width="14" height="12"/>
+      <path class="sc-roof" d="M716,84 Q756,68 796,84 L784,70 L728,70 Z"/>
+      <rect class="sc-roof2" x="748" y="60" width="16" height="10" rx="3"/>
+    </g>
+    <!-- foreground kura storehouse (left-centre) -->
+    <g>
+      <rect class="sc-wall" x="318" y="120" width="168" height="76"/>
+      <path class="sc-roof" d="M300,122 Q402,100 504,122 L470,92 L334,92 Z"/>
+      <rect class="sc-roof2" x="368" y="82" width="68" height="12" rx="4"/>
+      <rect class="sc-win" x="342" y="138" width="34" height="30"/>
+      <path class="sc-lattice" d="M353,138 L353,168 M365,138 L365,168 M342,148 L376,148 M342,158 L376,158"/>
+      <rect class="sc-door" x="404" y="140" width="40" height="56"/>
+      <path class="sc-lattice" d="M404,154 L444,154 M404,168 L444,168 M404,182 L444,182"/>
+      <circle class="sc-lamp" cx="436" cy="161" r="3.5"/>
+      <rect class="sc-win" x="452" y="138" width="24" height="22"/>
+      <path class="sc-lattice" d="M460,138 L460,160 M468,138 L468,160"/>
+    </g>
+    <!-- machiya with noren (centre) -->
+    <g>
+      <rect class="sc-wood" x="500" y="138" width="132" height="58"/>
+      <path class="sc-roof" d="M486,140 Q566,124 646,140 L618,116 L514,116 Z"/>
+      <rect class="sc-noren" x="522" y="148" width="26" height="30"/>
+      <rect class="sc-noren" x="552" y="148" width="26" height="30"/>
+      <rect class="sc-noren" x="582" y="148" width="26" height="30"/>
+      <rect class="sc-win" x="516" y="182" width="100" height="14"/>
+      <path class="sc-lattice" d="M532,182 L532,196 M548,182 L548,196 M564,182 L564,196 M580,182 L580,196 M596,182 L596,196"/>
+    </g>
+    <!-- smaller kura (right) -->
+    <g>
+      <rect class="sc-wall2" x="856" y="134" width="128" height="62"/>
+      <path class="sc-roof" d="M842,136 Q920,118 998,136 L968,110 L872,110 Z"/>
+      <rect class="sc-roof2" x="894" y="101" width="52" height="10" rx="4"/>
+      <rect class="sc-win" x="876" y="150" width="28" height="24"/>
+      <path class="sc-lattice" d="M885,150 L885,174 M895,150 L895,174 M876,162 L904,162"/>
+      <rect class="sc-door" x="924" y="152" width="34" height="44"/>
+    </g>
+    <!-- machiya far left + far right -->
+    <g>
+      <rect class="sc-wood2" x="96" y="146" width="118" height="50"/>
+      <path class="sc-roof2" d="M84,148 Q155,134 226,148 L202,126 L108,126 Z"/>
+      <rect class="sc-win" x="116" y="158" width="78" height="20"/>
+      <path class="sc-lattice" d="M132,158 L132,178 M148,158 L148,178 M164,158 L164,178 M180,158 L180,178"/>
+      <rect class="sc-wall2" x="1018" y="148" width="104" height="48"/>
+      <path class="sc-roof2" d="M1006,150 Q1070,136 1134,150 L1112,130 L1028,130 Z"/>
+      <rect class="sc-win" x="1040" y="160" width="24" height="20"/>
+      <rect class="sc-door" x="1080" y="162" width="28" height="34"/>
+    </g>
+    <!-- trees -->
+    <g>
+      <path class="sc-trunk" d="M262,196 L262,168"/>
+      <circle class="sc-tree" cx="262" cy="148" r="26"/><circle class="sc-tree" cx="240" cy="162" r="17"/><circle class="sc-tree" cx="284" cy="162" r="17"/>
+      <path class="sc-trunk" d="M662,196 L662,174"/>
+      <circle class="sc-tree" cx="662" cy="158" r="20"/><circle class="sc-tree" cx="646" cy="169" r="13"/><circle class="sc-tree" cx="678" cy="169" r="13"/>
+      <path class="sc-trunk" d="M1160,196 L1160,172"/>
+      <circle class="sc-tree" cx="1160" cy="154" r="22"/><circle class="sc-tree" cx="1142" cy="166" r="14"/>
+    </g>
+    <!-- street lamps + lanterns -->
+    <g>
+      <circle class="sc-glow" cx="292" cy="150" r="17"/><path class="sc-pole" d="M292,196 L292,156"/><circle class="sc-lamp" cx="292" cy="150" r="7"/>
+      <circle class="sc-glow" cx="838" cy="156" r="17"/><path class="sc-pole" d="M838,196 L838,162"/><circle class="sc-lamp" cx="838" cy="156" r="7"/>
+      <ellipse class="sc-lantern-r" cx="512" cy="146" rx="7" ry="9"/>
+      <ellipse class="sc-lantern-y" cx="620" cy="146" rx="7" ry="9"/>
+    </g>
+    <!-- Ibo river -->
+    <path class="sc-river" d="M0,196 L1200,196 L1200,220 L0,220 Z"/>
+    <path class="sc-river-line" d="M60,206 h54 M210,212 h72 M390,205 h60 M560,212 h78 M740,206 h58 M910,212 h70 M1060,206 h56"/>
   </svg>
 </header>
 <div class="wrap">
