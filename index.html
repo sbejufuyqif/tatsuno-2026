@@ -7,121 +7,226 @@
 <link rel="icon" href="data:,">
 <title>兵庫龍野跨年四天三夜｜12/30–1/2</title>
 <style>
-:root{--bg:#f3ece0;--paper:#fffdf7;--ink:#2b2118;--muted:#716354;--deep:#3a2417;--soy:#6b3a1f;--soy2:#96502a;--river:#2e7d7b;--river2:#3f9a94;--gold:#d99a35;--gold2:#f0b84e;--gold-soft:#f8ead0;--line:#e2d4bd;--must:#a83c1e;--must-bg:#f9e3d8;--opt:#2e7d7b;--opt-bg:#e0efec;--warn-bg:#fdf0d3;--closed:#8c2f22;--closed-bg:#f9e0da;--shadow:0 12px 32px rgba(58,36,23,.13);--shadow-sm:0 4px 14px rgba(58,36,23,.09)}
-@media(prefers-color-scheme:dark){:root{--bg:#171008;--paper:#271a10;--ink:#f4ead9;--muted:#c3ab8d;--deep:#120b05;--line:#4a3520;--gold-soft:#3d2c12;--must-bg:#452216;--opt-bg:#173936;--warn-bg:#3a2d0f;--closed:#ffab96;--closed-bg:#46231c;--shadow:0 12px 32px rgba(0,0,0,.45);--shadow-sm:0 4px 14px rgba(0,0,0,.35)}}
-*{box-sizing:border-box}html{scroll-behavior:smooth;line-break:strict}
-body{margin:0;color:var(--ink);font-family:"Noto Sans TC","Noto Sans JP","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.7;padding-bottom:max(env(safe-area-inset-bottom,0px),8px);background:radial-gradient(560px 320px at 110% -40px,rgba(217,154,53,.16),transparent 65%),radial-gradient(480px 300px at -10% 42%,rgba(46,125,123,.12),transparent 65%),radial-gradient(520px 340px at 105% 80%,rgba(150,80,42,.12),transparent 65%),var(--bg)}
+/* ===== Tatsuno castle-town system: washi, lattice, noren, ema =====
+   Deliberately unlike the Biwa lake/wave page and the Ise card template. */
+:root{
+ --bg:#efe6d4; --paper:#fdfaf1; --paper2:#f7efdc; --ink:#2e2015; --muted:#6d5b45;
+ --soy:#5a3319; --soy2:#8a4d24; --wood:#4a2c17; --wood2:#6e4423;
+ --tile:#4c5157; --river:#276e6a; --river2:#3b918a; --gold:#c8891f; --gold-soft:#f3e2ba;
+ --line:#d8c6a4; --must:#b23a1d; --must-bg:#f8e0d2; --opt:#276e6a; --opt-bg:#dcebe4;
+ --closed:#9c2b1c; --closed-bg:#f6ddd2; --warn-bg:#f7ead0;
+ --red:#d63c22; --blue:#2a6fb5; --yellow:#e8a812; --green:#3d8b4f;
+ --serif:"Noto Serif TC","Songti TC","PMingLiU","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+ --sans:"Noto Sans TC","Noto Sans JP","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+}
+@media(prefers-color-scheme:dark){:root{
+ --bg:#161009; --paper:#251a10; --paper2:#2e2013; --ink:#f2e6d0; --muted:#c2a982;
+ --soy:#d9a05f; --soy2:#eab877; --wood:#0f0904; --wood2:#3a2513; --tile:#8d949c;
+ --river:#7fc9c0; --river2:#5fb3aa; --gold:#e0aa3e; --gold-soft:#3d2c10; --line:#4d3820;
+ --must:#ffab8f; --must-bg:#452216; --opt:#8fd8d2; --opt-bg:#173936;
+ --closed:#ffab96; --closed-bg:#46231c; --warn-bg:#382a0e;
+}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;line-break:strict}
+body{margin:0;color:var(--ink);font-family:var(--sans);line-height:1.72;
+ padding-bottom:max(env(safe-area-inset-bottom,0px),8px);
+ /* washi + shoji lattice */
+ background:
+  repeating-linear-gradient(0deg,transparent 0 47px,color-mix(in srgb,var(--soy) 7%,transparent) 47px 48px),
+  repeating-linear-gradient(90deg,transparent 0 47px,color-mix(in srgb,var(--soy) 7%,transparent) 47px 48px),
+  radial-gradient(700px 380px at 85% -60px,color-mix(in srgb,var(--gold) 16%,transparent),transparent 65%),
+  var(--bg)}
 html[lang="ja"] body{font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans TC",system-ui,sans-serif}
-a{color:var(--soy2)}@media(prefers-color-scheme:dark){a{color:#f0b84e}}
-.wrap{max-width:980px;margin:0 auto;padding:0 16px 56px;position:relative}
-.hero{position:relative;overflow:hidden;color:#fdf6e7;border-radius:0 0 34px 34px;padding:30px 22px 108px;background:linear-gradient(180deg,#241207 0%,#4a2410 45%,#7a3f1d 78%,#2e7d7b 135%);box-shadow:0 18px 40px rgba(36,18,7,.4)}
+a{color:var(--soy2)}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px 60px;position:relative}
+
+/* ---------- Hero: noren curtain over a white wall ---------- */
+.hero{position:relative;overflow:hidden;color:var(--ink);
+ background:linear-gradient(180deg,var(--paper2),var(--paper) 70%);
+ border-bottom:6px solid var(--wood);
+ padding:0 22px 132px}
+.hero::before{ /* noren: hanging cloth panels with slits */
+ content:"";position:absolute;top:0;left:0;right:0;height:64px;z-index:3;pointer-events:none;
+ background:
+  repeating-linear-gradient(90deg,transparent 0 118px,rgba(0,0,0,.35) 118px 121px),
+  linear-gradient(180deg,#33506e,#2a425e);
+ border-bottom:3px solid #1d2f45;box-shadow:0 6px 14px rgba(30,20,10,.28)}
+.hero::after{ /* noren rod */
+ content:"";position:absolute;top:0;left:0;right:0;height:7px;z-index:4;pointer-events:none;
+ background:linear-gradient(180deg,#7a5230,#4a2c17)}
 .hero>*{position:relative;z-index:2}
-.hero-art{position:absolute;inset:auto 0 0 0;width:100%;height:165px;z-index:1;pointer-events:none}
-.hero-art .sun{fill:#f6c453}.hero-art .sun-halo{fill:#f0b84e;opacity:.22}
-.hero-art .mt{fill:#2a1508;opacity:.65}
-.hero-art .roof{fill:#1c0e05;opacity:.92}
-.hero-art .wall{fill:#f3e5cb;opacity:.9}
-.hero-art .river{fill:#bfe6e0;opacity:.5}
-.hero-art .river2{fill:#e8f6f2;opacity:.65}
-.hero-art .spark{fill:#ffe9b0}
-@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-50px)}}
-@keyframes twinkle{0%,100%{opacity:.25}50%{opacity:.9}}
-.hero-art .river{animation:drift 13s ease-in-out infinite alternate}
-.hero-art .spark{animation:twinkle 3.8s ease-in-out infinite}
-.hero-art .spark.s2{animation-delay:1.3s}.hero-art .spark.s3{animation-delay:2.2s}
-.lang-switch{display:inline-flex;align-items:center;gap:2px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:3px}
-.lang-switch button{margin:0;background:transparent;border:none;color:#fdf6e7;padding:6px 14px;min-height:40px;border-radius:999px;font-size:.92rem;cursor:pointer}
-.lang-switch button[aria-pressed="true"]{background:linear-gradient(135deg,#f6c453,#d99a35);color:#3a2417;font-weight:700}
-.hero .date{display:inline-block;letter-spacing:.18em;font-size:.82rem;color:#ffd98a;font-weight:700;margin-top:22px;padding:4px 12px;border:1px solid rgba(255,217,138,.55);border-radius:999px;background:rgba(36,18,7,.4)}
-.hero h1{margin:.45rem 0 .4rem;font-size:clamp(1.9rem,7vw,2.9rem);line-height:1.22;text-shadow:0 3px 18px rgba(0,0,0,.4)}
-.hero h1::after{content:"";display:block;width:72px;height:5px;border-radius:99px;margin-top:12px;background:linear-gradient(90deg,#f0b84e,#3f9a94)}
-.hero p{margin:.2rem 0;max-width:38em;color:#f7ead2}
-.hero .verified{margin-top:16px;display:inline-block;background:rgba(255,255,255,.13);border:1px solid rgba(255,217,138,.55);border-radius:14px;padding:8px 14px;font-size:.88rem}
-.legend{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 4px}
-.badge{display:inline-flex;align-items:center;gap:5px;font-size:.8rem;font-weight:700;border-radius:999px;padding:3px 11px;vertical-align:middle}
-.badge.must{background:var(--must-bg);color:var(--must)}
-.badge.opt{background:var(--opt-bg);color:var(--opt)}
-.badge.hard{background:var(--gold-soft);color:#8a5a08}
+.hero-inner{padding-top:92px;max-width:620px;padding-right:58px}
+@media(max-width:560px){.hero-inner{padding-right:48px}}
+.hero-art{position:absolute;inset:auto 0 0 0;width:100%;height:150px;z-index:1;pointer-events:none}
+.hero-art .sun{fill:#d63c22}.hero-art .sun-halo{fill:#e8a812;opacity:.25}
+.hero-art .mt{fill:color-mix(in srgb,var(--tile) 55%,transparent)}
+.hero-art .roof{fill:var(--tile)}
+.hero-art .wall{fill:#fdfaf1}
+@media(prefers-color-scheme:dark){.hero-art .wall{fill:#3a2c1a}.hero-art .roof{fill:#22262b}}
+.hero-art .river{fill:var(--river2);opacity:.45}
+.hero-art .river2{fill:var(--river2);opacity:.6}
+.hero-art .spark{fill:var(--gold)}
+/* vertical hanging scroll label, right side */
+.hero-scroll{position:absolute;top:84px;right:20px;z-index:3;pointer-events:none;
+ writing-mode:vertical-rl;font-family:var(--serif);font-weight:700;letter-spacing:.42em;
+ font-size:1.05rem;color:var(--soy);background:var(--paper);
+ border:2px solid var(--soy);outline:1px solid var(--line);outline-offset:3px;
+ padding:16px 8px 12px;box-shadow:4px 5px 0 color-mix(in srgb,var(--soy) 22%,transparent)}
+@media(max-width:560px){.hero-scroll{right:12px;font-size:.92rem;padding:12px 6px 10px;top:80px}}
+/* bunny-ear kamon emblem on the noren */
+.kamon{position:absolute;top:8px;left:50%;transform:translateX(-50%);z-index:5;width:52px;height:52px;pointer-events:none}
+.kamon .disc{fill:#fdfaf1;stroke:#1d2f45;stroke-width:3}
+.kamon .ear{fill:#ffffff;stroke:#2e2015;stroke-width:3.4}
+@media(max-width:560px){.kamon{width:44px;height:44px;top:10px}}
+.miffy-ears{display:none}
+.lang-switch{display:inline-flex;align-items:center;gap:2px;background:var(--paper);
+ border:2px solid var(--soy);border-radius:3px;padding:2px;box-shadow:3px 3px 0 color-mix(in srgb,var(--soy) 25%,transparent)}
+.lang-switch button{margin:0;background:transparent;border:none;color:var(--ink);padding:6px 14px;min-height:40px;border-radius:2px;font-size:.92rem;cursor:pointer;font-family:inherit}
+.lang-switch button[aria-pressed="true"]{background:var(--soy);color:#fdfaf1;font-weight:700}
+.hero .date{display:inline-block;margin-top:26px;font-family:var(--serif);letter-spacing:.22em;
+ font-size:.86rem;font-weight:700;color:var(--soy);
+ border-top:2px solid var(--gold);border-bottom:2px solid var(--gold);padding:5px 4px}
+.hero h1{margin:.35rem 0 .3rem;font-family:var(--serif);font-weight:800;
+ font-size:clamp(2.1rem,8vw,3.2rem);line-height:1.2;letter-spacing:.04em;color:var(--ink)}
+.hero h1::after{content:"";display:block;width:120px;height:6px;margin-top:14px;
+ background:repeating-linear-gradient(90deg,var(--red) 0 24px,var(--yellow) 24px 48px,var(--blue) 48px 72px,var(--green) 72px 96px,var(--soy) 96px 120px)}
+.hero p{margin:.3rem 0;max-width:34em;color:var(--muted)}
+.hero .verified{margin-top:16px;display:inline-block;background:var(--paper2);
+ border:1.5px dashed var(--gold);border-radius:3px;padding:8px 14px;font-size:.88rem;color:var(--ink)}
+
+/* ---------- Legend + wooden-sign nav ---------- */
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
+.badge{display:inline-flex;align-items:center;gap:5px;font-size:.8rem;font-weight:700;
+ border-radius:3px;padding:3px 10px;vertical-align:middle;border:2px solid}
+.badge.must{background:var(--must-bg);color:var(--must);border-color:var(--red)}
+.badge.opt{background:var(--opt-bg);color:var(--opt);border-color:var(--blue)}
+.badge.hard{background:var(--gold-soft);color:#7a5206;border-color:var(--yellow)}
 @media(prefers-color-scheme:dark){.badge.hard{color:#ffd98a}}
-.badge.closed{background:var(--closed-bg);color:var(--closed)}
-.badge.info{background:var(--paper);color:var(--muted);border:1px dashed var(--muted)}
-nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);margin:14px -16px 0;padding:10px 16px;display:flex;gap:8px;flex-wrap:wrap}
-nav a{text-decoration:none;font-weight:700;font-size:.92rem;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 15px;min-height:44px;display:inline-flex;align-items:center;box-shadow:var(--shadow-sm)}
-nav a:active{transform:scale(.96)}
-section{margin-top:40px;scroll-margin-top:76px;animation:rise .5s ease both}
-@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-h2{font-size:1.5rem;margin:0 0 6px;display:flex;align-items:center;gap:11px;flex-wrap:wrap;line-height:1.35}
-h2::before{content:"";flex:0 0 auto;width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f6c453,#d99a35 70%);box-shadow:0 0 0 5px var(--gold-soft)}
-h2 .day{color:#fff;font-size:.82rem;font-weight:800;letter-spacing:.12em;background:linear-gradient(135deg,var(--soy),var(--soy2));border-radius:999px;padding:4px 13px;box-shadow:0 4px 12px rgba(107,58,31,.35)}
-h2 .day.river{background:linear-gradient(135deg,var(--river),var(--river2))}
-.sub{color:var(--muted);margin:0 0 16px;padding-left:21px}
-.card{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:19px 19px 19px 23px;box-shadow:var(--shadow);margin-bottom:15px;overflow:hidden}
-.card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(180deg,var(--gold2),var(--soy2) 55%,var(--river))}
-.card.river::before{background:linear-gradient(180deg,var(--river2),var(--river) 60%,var(--gold))}
-.card h3{margin:0 0 9px;font-size:1.13rem;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.badge.closed{background:var(--closed-bg);color:var(--closed);border-color:var(--closed)}
+.badge.info{background:var(--paper);color:var(--muted);border:1.5px dashed var(--muted)}
+nav{position:sticky;top:0;z-index:20;margin:16px -16px 0;padding:10px 16px;
+ display:flex;gap:8px;flex-wrap:wrap;
+ background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);
+ border-bottom:2px solid var(--line)}
+nav a{text-decoration:none;font-weight:700;font-size:.92rem;color:var(--ink);
+ background:linear-gradient(180deg,var(--paper),var(--paper2));
+ border:2px solid var(--wood2);border-radius:3px;padding:8px 14px;min-height:44px;
+ display:inline-flex;align-items:center;box-shadow:2px 3px 0 color-mix(in srgb,var(--wood) 30%,transparent)}
+nav a:active{transform:translate(1px,2px);box-shadow:1px 1px 0 color-mix(in srgb,var(--wood) 30%,transparent)}
+
+/* ---------- Sections: vertical side label like a shop sign ---------- */
+section{margin-top:46px;scroll-margin-top:80px;position:relative;padding-left:46px;
+ animation:rise .5s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+section::before{content:attr(data-side);position:absolute;left:0;top:2px;
+ writing-mode:vertical-rl;font-family:var(--serif);font-weight:700;letter-spacing:.38em;
+ font-size:.95rem;color:#fdfaf1;background:var(--soy);
+ padding:14px 6px 10px;border:2px solid var(--wood);
+ box-shadow:3px 3px 0 color-mix(in srgb,var(--wood) 28%,transparent)}
+section.river-side::before{background:var(--river);border-color:color-mix(in srgb,var(--river) 70%,#000)}
+@media(max-width:520px){section{padding-left:40px}section::before{font-size:.85rem;padding:12px 5px 8px}}
+h2{font-family:var(--serif);font-size:1.45rem;font-weight:800;margin:0 0 6px;
+ display:flex;align-items:center;gap:10px;flex-wrap:wrap;line-height:1.4;letter-spacing:.03em}
+h2 .day{font-family:var(--sans);color:#fdfaf1;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+ background:var(--wood2);border:2px solid var(--wood);border-radius:3px;padding:4px 11px;
+ box-shadow:2px 2px 0 color-mix(in srgb,var(--wood) 30%,transparent)}
+h2 .day.river{background:var(--river);border-color:color-mix(in srgb,var(--river) 65%,#000)}
+.sub{color:var(--muted);margin:0 0 16px}
+
+/* ---------- Cards: ema / wooden plaque, not floating islands ---------- */
+.card{position:relative;background:
+  repeating-linear-gradient(0deg,transparent 0 27px,color-mix(in srgb,var(--soy) 4%,transparent) 27px 28px),
+  var(--paper);
+ border:2px solid var(--wood2);border-radius:4px;
+ padding:26px 18px 18px;margin-bottom:16px;
+ box-shadow:5px 6px 0 color-mix(in srgb,var(--wood) 18%,transparent)}
+.card::before{ /* ema hanging hole + cord */
+ content:"";position:absolute;top:9px;left:50%;transform:translateX(-50%);
+ width:13px;height:13px;border-radius:50%;background:var(--bg);
+ border:2.5px solid var(--wood2);box-shadow:inset 0 1px 3px rgba(0,0,0,.35)}
+.card::after{content:"";position:absolute;top:0;left:calc(50% - 14px);width:28px;height:12px;
+ border-left:2px solid var(--red);border-right:2px solid var(--red);opacity:.75;pointer-events:none}
+.card.river{border-color:color-mix(in srgb,var(--river) 75%,#000)}
+.card.river::before{border-color:var(--river)}
+.card h3{margin:0 0 9px;font-family:var(--serif);font-size:1.14rem;font-weight:800;
+ display:flex;gap:8px;align-items:center;flex-wrap:wrap;
+ border-bottom:2px solid var(--line);padding-bottom:8px}
 .card p{margin:.35rem 0}
 ul{margin:.4rem 0;padding-left:1.25rem}li{margin:.35rem 0}
 .grid{display:grid;gap:14px}
 @media(min-width:760px){.grid.two{grid-template-columns:1fr 1fr}}
-.map{display:inline-flex;align-items:center;gap:7px;margin:11px 8px 0 0;text-decoration:none;font-weight:700;font-size:.9rem;color:var(--river);background:var(--opt-bg);border:1.5px solid color-mix(in srgb,var(--river) 55%,transparent);border-radius:999px;padding:7px 15px 7px 12px;min-height:44px}
-@media(prefers-color-scheme:dark){.map{color:#8fd8d2}}
-.map::before{content:"";flex:0 0 auto;width:15px;height:15px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 1 1 0 5z'/%3E%3C/svg%3E") center/contain no-repeat}
-.map:active{transform:scale(.96)}
+.map{display:inline-flex;align-items:center;gap:7px;margin:11px 8px 0 0;text-decoration:none;
+ font-weight:700;font-size:.9rem;color:var(--river);background:var(--paper);
+ border:2px solid var(--river);border-radius:3px;padding:7px 14px 7px 11px;min-height:44px;
+ box-shadow:2px 3px 0 color-mix(in srgb,var(--river) 30%,transparent)}
+.map::before{content:"";flex:0 0 auto;width:15px;height:15px;background:currentColor;
+ -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z'/%3E%3C/svg%3E") center/contain no-repeat;
+ mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z'/%3E%3C/svg%3E") center/contain no-repeat}
+.map:active{transform:translate(1px,2px);box-shadow:1px 1px 0 color-mix(in srgb,var(--river) 30%,transparent)}
 .time{font-variant-numeric:tabular-nums;font-weight:800;color:var(--soy2)}
-.alert{background:linear-gradient(135deg,var(--warn-bg),color-mix(in srgb,var(--warn-bg) 55%,var(--paper)));border:1px solid var(--gold);border-left:5px solid var(--gold);border-radius:16px;padding:13px 17px;margin-bottom:15px;box-shadow:var(--shadow-sm)}
-.tl{list-style:none;margin:6px 0 2px;padding:0 0 0 8px;position:relative}
-.tl::before{content:"";position:absolute;left:15px;top:14px;bottom:14px;width:3px;border-radius:99px;background:linear-gradient(180deg,var(--gold2),var(--soy2) 45%,var(--river))}
-.tl li{position:relative;display:flex;gap:14px;padding:12px 0 12px 26px}
-.tl li::before{content:"";position:absolute;left:2px;top:20px;width:13px;height:13px;border-radius:50%;background:var(--paper);border:3.5px solid var(--soy2);box-shadow:0 0 0 3px var(--gold-soft);z-index:1}
-.tl li:nth-child(1)::before{border-color:var(--gold)}
-.tl .t{flex:0 0 auto;align-self:flex-start;font-weight:800;font-variant-numeric:tabular-nums;color:var(--deep);background:linear-gradient(135deg,var(--gold-soft),color-mix(in srgb,var(--gold-soft) 55%,var(--paper)));border:1px solid color-mix(in srgb,var(--gold) 55%,transparent);border-radius:999px;padding:3px 12px;font-size:.88rem;white-space:nowrap}
-@media(prefers-color-scheme:dark){.tl .t{color:#ffd98a}}
+.alert{background:var(--warn-bg);border:2px solid var(--gold);border-radius:4px;padding:13px 17px;margin-bottom:15px}
+
+/* closures = dark wooden notice board */
+#closures .card{background:
+  repeating-linear-gradient(90deg,transparent 0 86px,rgba(0,0,0,.22) 86px 88px),
+  linear-gradient(180deg,#4a2c17,#3a2110);
+ border-color:#241407;color:#f6ead2;box-shadow:6px 7px 0 rgba(36,20,7,.3)}
+#closures .card::before{background:var(--bg);border-color:#241407}
+#closures th{color:#e8cf9f}#closures td,#closures th{border-bottom:1px solid rgba(246,234,210,.25)}
+#closures small{color:#e0cda6}
+
+/* ---------- Timeline: stone-paved street with lanterns ---------- */
+.tl{list-style:none;margin:6px 0 2px;padding:0 0 0 10px;position:relative}
+.tl::before{content:"";position:absolute;left:19px;top:16px;bottom:16px;width:10px;
+ background:repeating-linear-gradient(180deg,var(--tile) 0 16px,transparent 16px 22px);
+ opacity:.55;border-radius:2px}
+.tl li{position:relative;display:flex;gap:14px;padding:13px 0 13px 34px}
+.tl li::before{ /* paper lantern node */
+ content:"";position:absolute;left:6px;top:16px;width:17px;height:23px;z-index:1;
+ border-radius:46% 46% 46% 46%/38% 38% 38% 38%;
+ background:radial-gradient(circle at 50% 42%,#ffe9b0,#f2b64f 72%,#d98f26);
+ border:2px solid var(--wood);box-shadow:0 0 14px 3px rgba(242,182,79,.45)}
+.tl li:nth-child(2)::before{background:radial-gradient(circle at 50% 42%,#ffd9c9,#e4572e 72%,#b23a1d)}
+.tl li:nth-child(3)::before{background:radial-gradient(circle at 50% 42%,#d6ecff,#5b9bd5 72%,#2a6fb5)}
+.tl .t{flex:0 0 auto;align-self:flex-start;font-weight:800;font-variant-numeric:tabular-nums;
+ font-family:var(--serif);color:var(--soy);background:var(--paper2);
+ border:2px solid var(--soy);border-radius:3px;padding:3px 11px;font-size:.9rem;white-space:nowrap;
+ box-shadow:2px 2px 0 color-mix(in srgb,var(--soy) 25%,transparent)}
 .tl .d{flex:1;min-width:0;padding-top:2px}
 @media(max-width:520px){.tl li{flex-direction:column;gap:6px}}
+
 table{width:100%;border-collapse:collapse;font-size:.93rem}
-th,td{text-align:left;padding:8px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-th{color:var(--muted);font-size:.85rem;letter-spacing:.06em}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-size:.85rem;letter-spacing:.06em;font-family:var(--serif)}
 td .badge{white-space:nowrap}
-#tickets .card{border:1.5px solid color-mix(in srgb,var(--gold) 65%,transparent);background:radial-gradient(circle 13px at 0 50%,var(--bg) 12px,transparent 13px),radial-gradient(circle 13px at 100% 50%,var(--bg) 12px,transparent 13px),linear-gradient(135deg,color-mix(in srgb,var(--gold-soft) 65%,var(--paper)),var(--paper) 55%)}
-#tickets .card::before{display:none}
-#tickets .card::after{content:"";position:absolute;top:14px;bottom:14px;right:52px;border-left:2px dashed color-mix(in srgb,var(--gold) 70%,transparent);pointer-events:none}
-@media(max-width:560px){#tickets .card::after{display:none}}
-.unconfirmed{border:1.5px dashed color-mix(in srgb,var(--gold) 80%,var(--muted));background:linear-gradient(180deg,color-mix(in srgb,var(--warn-bg) 55%,var(--paper)),var(--paper) 140px)}
-.unconfirmed::before{background:repeating-linear-gradient(180deg,var(--gold) 0 7px,transparent 7px 14px)}
+@media(max-width:560px){td .badge{white-space:normal}table{font-size:.88rem}th,td{padding:7px 5px}}
+
+/* tickets = station wooden plaque */
+#tickets .card{background:linear-gradient(180deg,var(--paper2),var(--paper));
+ border:3px double var(--wood2)}
+.unconfirmed{border:2px dashed var(--gold);background:var(--paper)}
 small{color:var(--muted)}
-footer{margin-top:44px;color:var(--muted);font-size:.9rem;text-align:center;padding:20px 14px 4px;position:relative}
-footer::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:120px;height:4px;border-radius:99px;background:linear-gradient(90deg,transparent,var(--river2),var(--gold2),transparent)}
+footer{margin-top:48px;color:var(--muted);font-size:.9rem;text-align:center;
+ padding:22px 14px 4px;position:relative;font-family:var(--serif)}
+footer::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);
+ width:150px;height:8px;
+ background:repeating-linear-gradient(90deg,var(--soy) 0 18px,transparent 18px 24px)}
 .src a{text-decoration:none;border-bottom:1px dotted currentColor;overflow-wrap:anywhere}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-
-/* ---------- picture-book accents: abstract ear motif, primary dots ---------- */
-body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;
- background-image:radial-gradient(circle,#e4572e26 2.2px,transparent 2.8px),radial-gradient(circle,#2a7fbf22 2.2px,transparent 2.8px),radial-gradient(circle,#f2c2302b 2.2px,transparent 2.8px);
- background-size:56px 56px,56px 56px,56px 56px;background-position:0 0,28px 18px,14px 38px}
-.hero,.wrap{z-index:1}
-.miffy-ears{position:absolute;top:-14px;right:18px;width:74px;height:92px;z-index:3;pointer-events:none;transform-origin:50% 90%;animation:earSway 7s ease-in-out infinite alternate;filter:drop-shadow(0 4px 8px rgba(0,0,0,.25))}
-@keyframes earSway{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
-@media(max-width:520px){.miffy-ears{width:56px;height:70px;right:12px;top:-10px}}
-h2::before{width:24px;height:28px;border-radius:0;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2044%2052%27%3E%3Cellipse%20cx%3D%2714%27%20cy%3D%2724%27%20rx%3D%278%27%20ry%3D%2722%27%20fill%3D%27%23ffffff%27%20stroke%3D%27%232b2118%27%20stroke-width%3D%274%27%2F%3E%3Cellipse%20cx%3D%2730%27%20cy%3D%2724%27%20rx%3D%278%27%20ry%3D%2722%27%20fill%3D%27%23ffffff%27%20stroke%3D%27%232b2118%27%20stroke-width%3D%274%27%2F%3E%3Cellipse%20cx%3D%2714%27%20cy%3D%2726%27%20rx%3D%273.4%27%20ry%3D%2714%27%20fill%3D%27%23e4572e%27%2F%3E%3Cellipse%20cx%3D%2730%27%20cy%3D%2726%27%20rx%3D%273.4%27%20ry%3D%2714%27%20fill%3D%27%23f2c230%27%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;box-shadow:none}
-.sub{padding-left:35px}
-h2 .day{border:2.5px solid rgba(255,255,255,.85);outline:2px solid #2b211833}
-.badge{border:2px solid #2b211840}
-.badge.must{border-color:#e4572e}
-.badge.opt{border-color:#2a7fbf}
-.badge.hard{border-color:#d99a1f}
-.map{border-width:2.5px;border-color:color-mix(in srgb,var(--river) 75%,#2b2118)}
-nav a{border-width:2px}
-.tl li:nth-child(2)::before{border-color:#e4572e}
-.tl li:nth-child(3)::before{border-color:#2a7fbf}
-.tl li:nth-child(4)::before{border-color:#3f9a4d}
-.tl li:nth-child(5)::before{border-color:#d99a1f}
-footer::after{content:"";display:block;height:30px;margin:14px auto 0;max-width:220px;
- background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2044%2052%27%3E%3Cellipse%20cx%3D%2714%27%20cy%3D%2724%27%20rx%3D%278%27%20ry%3D%2722%27%20fill%3D%27%23ffffff%27%20stroke%3D%27%232b2118%27%20stroke-width%3D%274%27%2F%3E%3Cellipse%20cx%3D%2730%27%20cy%3D%2724%27%20rx%3D%278%27%20ry%3D%2722%27%20fill%3D%27%23ffffff%27%20stroke%3D%27%232b2118%27%20stroke-width%3D%274%27%2F%3E%3Cellipse%20cx%3D%2714%27%20cy%3D%2726%27%20rx%3D%273.4%27%20ry%3D%2714%27%20fill%3D%27%23e4572e%27%2F%3E%3Cellipse%20cx%3D%2730%27%20cy%3D%2726%27%20rx%3D%273.4%27%20ry%3D%2714%27%20fill%3D%27%23f2c230%27%2F%3E%3C%2Fsvg%3E") center/auto 30px repeat-x;opacity:.9}
-@media(prefers-reduced-motion:reduce){.miffy-ears{animation:none}}
 </style>
 </head>
 <body>
 <header class="hero">
+  <svg class="kamon" aria-hidden="true" viewBox="0 0 100 100" focusable="false">
+    <circle class="disc" cx="50" cy="50" r="45"/>
+    <ellipse class="ear" cx="38" cy="48" rx="10" ry="30"/>
+    <ellipse class="ear" cx="62" cy="48" rx="10" ry="30"/>
+    <ellipse cx="38" cy="52" rx="4" ry="19" fill="#d63c22"/>
+    <ellipse cx="62" cy="52" rx="4" ry="19" fill="#e8a812"/>
+    <circle cx="50" cy="84" r="4" fill="#2a6fb5"/>
+  </svg>
+  <div class="hero-scroll" aria-hidden="true">龍野城下町</div>
+
   <svg class="miffy-ears" aria-hidden="true" viewBox="0 0 88 104" focusable="false">
     <ellipse cx="28" cy="50" rx="15" ry="46" fill="#ffffff" stroke="#2b2118" stroke-width="6"/>
     <ellipse cx="60" cy="50" rx="15" ry="46" fill="#ffffff" stroke="#2b2118" stroke-width="6"/>
@@ -130,6 +235,7 @@ footer::after{content:"";display:block;height:30px;margin:14px auto 0;max-width:
     <circle cx="8" cy="96" r="5" fill="#2a7fbf"/><circle cx="80" cy="96" r="5" fill="#3f9a4d"/>
   </svg>
 
+  <div class="hero-inner">
   <div class="lang-switch" role="group" aria-label="語言 / 言語" data-i18n-aria="langSwitchAria">
     <button type="button" data-lang-btn="zh-Hant" aria-pressed="true">中文</button>
     <span aria-hidden="true">｜</span>
@@ -139,6 +245,7 @@ footer::after{content:"";display:block;height:30px;margin:14px auto 0;max-width:
   <h1 data-i18n="heroTitle">兵庫龍野跨年</h1>
   <p data-i18n="heroIntro">醤油與素麵的城下町，住三晚慢慢跨年。選項池排法，只標硬性時間；年末年始休館的先講清楚。</p>
   <p class="verified" data-i18n="heroVerified">資料查證：2026-12-26，官方來源優先；班次與現場狀況以當日公告為準。</p>
+  </div>
   <svg class="hero-art" aria-hidden="true" viewBox="0 0 1000 165" preserveAspectRatio="xMidYMax slice" focusable="false">
     <circle class="sun-halo" cx="845" cy="46" r="48"/><circle class="sun" cx="845" cy="46" r="27"/>
     <circle class="spark" cx="110" cy="24" r="2.4"/><circle class="spark s2" cx="300" cy="14" r="1.8"/>
@@ -165,7 +272,7 @@ footer::after{content:"";display:block;height:30px;margin:14px auto 0;max-width:
   <a href="#closures" data-i18n="navClosures">休館總表</a><a href="#day1" data-i18n="navDay1">12/30 出發</a><a href="#day2" data-i18n="navDay2">12/31</a><a href="#day3" data-i18n="navDay3">1/1 初詣</a><a href="#day4" data-i18n="navDay4">1/2 回程</a><a href="#food" data-i18n="navFood">吃</a><a href="#tickets" data-i18n="navTickets">交通・票券</a><a href="#check" data-i18n="navCheck">未確認・來源</a>
 </nav>
 
-<section id="closures">
+<section id="closures" data-side="休館">
   <h2 data-i18n="clH2"><span class="day">CHECK FIRST</span>年末年始休館總表</h2>
   <p class="sub" data-i18n="clSub">這趟最重要的事：龍野的設施幾乎全在休館期內。城下町街道、神社寺院、公園戶外照常走，進館參觀要等下次。</p>
   <div class="card">
@@ -184,7 +291,7 @@ footer::after{content:"";display:block;height:30px;margin:14px auto 0;max-width:
   </div>
 </section>
 
-<section id="day1">
+<section id="day1" data-side="初日">
   <h2 data-i18n="d1H2"><span class="day">DAY 1 · 12/30 週三</span>大阪 → 龍野，傍晚入住</h2>
   <p class="sub" data-i18n="d1Sub">天氣多雲、最高約 10°C、降雨機率低。住宿 17:00 後才能入住，白天不用趕。</p>
   <div class="card">
@@ -202,7 +309,7 @@ footer::after{content:"";display:block;height:30px;margin:14px auto 0;max-width:
   </div>
 </section>
 
-<section id="day2">
+<section id="day2" class="river-side" data-side="大晦日">
   <h2 data-i18n="d2H2"><span class="day river">DAY 2 · 12/31 週四</span>姫路城，或留在龍野跨年</h2>
   <p class="sub" data-i18n="d2Sub">預報有雨（降雨機率約 80%）、最高約 9°C，出發前再確認。雨天就把戶外行程換成姫路城室內與車站周邊。</p>
   <div class="grid two">
@@ -227,7 +334,7 @@ footer::after{content:"";display:block;height:30px;margin:14px auto 0;max-width:
   </div>
 </section>
 
-<section id="day3">
+<section id="day3" data-side="元旦">
   <h2 data-i18n="d3H2"><span class="day">DAY 3 · 1/1 週五</span>初詣與御朱印</h2>
   <p class="sub" data-i18n="d3Sub">多雲、最高約 10°C、風強。日出約 7:09。設施仍休館，今天是神社寺院與街道的日子。</p>
   <div class="card">
@@ -251,7 +358,7 @@ footer::after{content:"";display:block;height:30px;margin:14px auto 0;max-width:
   </div>
 </section>
 
-<section id="day4">
+<section id="day4" class="river-side" data-side="帰路">
   <h2 data-i18n="d4H2"><span class="day river">DAY 4 · 1/2 週六</span>退房，往大阪方向</h2>
   <p class="sub" data-i18n="d4Sub">多雲、最高約 6°C、風強體感冷。退房 9:00–11:00。</p>
   <div class="card">
@@ -265,7 +372,7 @@ footer::after{content:"";display:block;height:30px;margin:14px auto 0;max-width:
   </div>
 </section>
 
-<section id="food">
+<section id="food" data-side="食事">
   <h2 data-i18n="foodH2"><span class="day">FOOD</span>吃：素麵、醤油，簡單就好</h2>
   <p class="sub" data-i18n="foodSub">龍野名物是揖保乃糸素麵與淡口醤油。但年末年始多數店休假，先講清楚再挑。</p>
   <div class="grid two">
@@ -290,7 +397,7 @@ footer::after{content:"";display:block;height:30px;margin:14px auto 0;max-width:
   </div>
 </section>
 
-<section id="tickets">
+<section id="tickets" data-side="交通">
   <h2 data-i18n="tkH2"><span class="day">TRANSPORT</span>交通・票券：刷 IC 就好</h2>
   <p class="sub" data-i18n="tkSub">這一帶沒有值得買的周遊券，不用研究。</p>
   <div class="card">
@@ -304,7 +411,7 @@ footer::after{content:"";display:block;height:30px;margin:14px auto 0;max-width:
   </div>
 </section>
 
-<section id="check">
+<section id="check" data-side="確認">
   <h2 data-i18n="ckH2"><span class="day">CHECK</span>未確認清單・來源</h2>
   <div class="card unconfirmed">
     <h3 data-i18n="ckH3">未確認（現場為準）</h3>
